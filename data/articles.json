@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T21:21:09.907063+00:00",
+  "updatedAt": "2026-11-28T20:09:40.465842+00:00",
   "demo": false,
   "articles": [
     {
@@ -26,8 +26,8 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclZtU0xWZEpia0x5MUNDQ3huZHFnS09jRkVSbU9UNjU2dEozbkQxblI5X2JDSG1LMWY0ZG1UOFZUWVg1WmhWV1daNGI3Y2dZa1hBaWhxVjE2WWRWVl9DM3NHTEtnN0tHcE90SVN0SG5TMWN4YVhwYTdqWmNtNllDLTg4VTFfSHlENndfRmd1aGdnVlk0Ti1JeExtUE1UTTRaSnFLTmowVG1HNWVnLVRhQ3JtdUcwRVVu?oc=5",
       "source": "Bioengineer.org",
       "publishedAt": "2026-11-25T22:22:44+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
+      "topic": "Health equity",
+      "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "498279bbf8cb799e",
@@ -62,8 +62,8 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXd5OUQ4dGl5VktfdTB3TWkycEZaTXVWd0cxQXk2V3RYbThRNEtWTnNiTS1MMk1mM1RLZWFqUnlaQVFqZkdJWW15aTJBdnJJcnpkcG9jWXFDc0ZpVzdHb3p0RTJQMHFnVW1GX2tpVk11SUdZb2lweVY1VUFqcGFnZWlPWndobW5JQ1p1Z1JZTHF1RmphdktYU1BtMkcwWFg0S0hleXNueWdJeDdydlkzcUUySlV5VTFZNU1wbmx6X1Z3d1l2Q09Qc0FmMjYwWjZhSEFTZVFSN0NndmtOdXc?oc=5",
       "source": "Radiology Business",
       "publishedAt": "2026-11-25T08:43:26+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Radiology Business on policy & oversight in health AI. Follow the source link for the full story and context."
+      "topic": "Safety & standards",
+      "description": "Reporting from Radiology Business on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "64aaf7976234e91b",
@@ -300,6 +300,15 @@
       "description": "Reporting from The Detroit News on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "6378c7023132f297",
+      "title": "Healthcare AI Governance Market Size, Share & Growth [2034]",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTVZueG5IMVY4NWtOaVhjeENSaGZHbkRuS1pZdllVSlhXM2lfZFZSd3hvN3FVVVBfOUFhaXdsOGExNTFoSkE5VWw1ZU9BLU1NWjBzbWd2WlpGY255ZjNqTHEwdE9nVkk5a2FDMklZcGpybmVtbXRvbzU0RUJxNDYyR2ZndU4?oc=5",
+      "source": "Fortune Business Insights",
+      "publishedAt": "2026-11-09T08:00:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Fortune Business Insights on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "678c9e70294a112a",
       "title": "Critics warn of health data privacy concerns as Ottawa ramps up AI strategy",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQTRlOHlmVHNRdGtFOVdyVHp3eldvNE5xREM2aTJkZnZiLXQtRjVpU0pnQVItOTFydno4NkNnY2Fud0d0b2JmLXpmXzFrUXBGLXhZSjZlTWtLSzNDdW1Gb1ltQmloT3pWQWVpRVdGZFU1cUdEZ04zTDNvYzQyd3M0SWNB?oc=5",
@@ -478,34 +487,7 @@
       "publishedAt": "2026-10-30T01:48:38+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from CASRAI on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "6981de01296730e1",
-      "title": "Harry Nelson and Nicholas Merkin Launch HealthcareCompliance.ai, a Platform for Governing AI in Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcVpWZHF2OHd0aHJZelZMRXptc29MU2hXamtuQUhQOWFZQkNwaGFQT2xsM1gtVTQtdnp2Y25rTDhHanhwQkRfandKWmp0ZGdqTVloQldtcTlYeW9zRUZVVks3YkRWbHhtYk9uZTlPMi1FaDhCSlVKbDBPa1VCRWdiMXNFZnFfSjNsblAwaGVudG00WFVOOWVpV2ZVZThSMDVqZDkxbFFjSTNVU0tVejBVbm1nbVJ4YVdCUUU1RUZYcGR4eFpRVXhvbGh2UVc4aTRXSXVWc0hkUkN6MWpGNFJyYkpITUlMenlTT0NaWF92RzRTT2Z3NFVaZUxuWQ?oc=5",
-      "source": "The Des Moines Register",
-      "publishedAt": "2026-10-29T18:43:19+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from The Des Moines Register on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "c55dfdfa6066bf6a",
-      "title": "Equity within the Chilean health system in the age of artificial intelligence",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNXVMTjRCYkVQNjFXMzg4MG5MS01udmJNbF9YcENsVldrbDE0alRjNHI4NVRmcnFGMVBEbTV0bnhkY1h0ZXNTY2NyV1JhcWl2T2ZWUzZxeG1UbnBqUEZmM0FCREV5R2VrV2hKTHBiNkhWbURwWnF6bFJLV2ZheFBPd2k0NnRSZ0dHLXhqQWllZE92el9yTDd3?oc=5",
-      "source": "Frontiers",
-      "publishedAt": "2026-10-29T17:36:45+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Frontiers on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "67558eb4ea296f91",
-      "title": "AI Model Governance in Pharmacovigilance: FDA’s Credibility Framework and E2B(R3)",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lRm42cnBDemNrbTFCbzhBSVczQ2hGTE5VcFo4NDJvQUFfNEJ4SC1vUjUxRWRnRHNMaWdpa09sT2lRcTJ2cDR3SnFyZ0dGekhISUdNdEpUVlJsaVh6Y2VLNWpfQjl1a3Z4Q3ZjTHZFMzdRQXNRSXg0?oc=5",
-      "source": "CASRAI",
-      "publishedAt": "2026-10-29T07:00:00+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from CASRAI on safety & standards in health AI. Follow the source link for the full story and context."
     }
   ],
-  "warning": "Some sources could not be refreshed; previously collected stories are retained."
+  "warning": null
 }
