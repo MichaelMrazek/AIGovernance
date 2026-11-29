@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:09:40.465842+00:00",
+  "updatedAt": "2026-11-29T20:35:35.736473+00:00",
   "demo": false,
   "articles": [
     {
@@ -62,8 +62,8 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXd5OUQ4dGl5VktfdTB3TWkycEZaTXVWd0cxQXk2V3RYbThRNEtWTnNiTS1MMk1mM1RLZWFqUnlaQVFqZkdJWW15aTJBdnJJcnpkcG9jWXFDc0ZpVzdHb3p0RTJQMHFnVW1GX2tpVk11SUdZb2lweVY1VUFqcGFnZWlPWndobW5JQ1p1Z1JZTHF1RmphdktYU1BtMkcwWFg0S0hleXNueWdJeDdydlkzcUUySlV5VTFZNU1wbmx6X1Z3d1l2Q09Qc0FmMjYwWjZhSEFTZVFSN0NndmtOdXc?oc=5",
       "source": "Radiology Business",
       "publishedAt": "2026-11-25T08:43:26+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Radiology Business on safety & standards in health AI. Follow the source link for the full story and context."
+      "topic": "Policy & oversight",
+      "description": "Reporting from Radiology Business on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "64aaf7976234e91b",
@@ -73,6 +73,15 @@
       "publishedAt": "2026-11-25T08:23:46+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from Legal 500 on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "2b5eb0f18e4ac7a8",
+      "title": "Beyond the algorithm: addressing accountability gaps in clinical artificial intelligence",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWFscElpOWg1bmtJcnlUM2dNbnFndnVPcGlwSzNXRFFiWHFIX0lDSkRMU2xEZTFFclg0SjJ1SGxMc05lR3Y2Z0Q5SEpJMDJYQXhCOXZwNHJEUGE1V2c5N1N6cklqWG1aYnZTcC1qSEZSZWtWcXhtZzc3dXNiUC1GSVlGRVJpbE1Nek1GQWJqMk9WUkJfcFpN?oc=5",
+      "source": "Frontiers",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Frontiers on health equity in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "7592ba4b6b8f5b06",
@@ -118,6 +127,15 @@
       "publishedAt": "2026-11-20T23:11:08+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Bioengineer.org on safety & standards in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "e9708c2647928f72",
+      "title": "Artificial Intelligence for Health: New PAHO Publication Examines the Opportunities and Risks of Reinforcement Learning",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUY5el9qNmZQa1hEV3hYcFdwQmdUcUNLVkpGMHd2QXlFTVRQUVJRS28tM0JxbVAzTHR2b2E1elUwRkh0UlZXbEZIVFoxMmpXZF9nX2VGS0dOOXFOMTg1TURLMHpwSmwxVkRhY3pDUDZUcE5ydXZqbk1lNEZybVVPWVdNZnBmcVBMVE9FbzVCbHFkdFN0N2Y1eXhoeWVCTDBGaXNxTnhnUG5jbXhnTmkzUy1oNjJZWGl0THc?oc=5",
+      "source": "Pan American Health Organization (PAHO)",
+      "publishedAt": "2026-11-20T15:48:33+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Pan American Health Organization (PAHO) on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "43adabe51dae2cb0",
@@ -433,60 +451,6 @@
       "publishedAt": "2026-10-30T21:37:00+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from RAPS on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "89a75b150a1e9b16",
-      "title": "MP pushes for regulation of AI in healthcare, medical education",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeW5lMVdZVUFob09wd0VtNnhsaTMyQUtHdU45Nm4tMWc1a0YtZk9kWF9VX3JHdEY5bENsVUMwYkRCOUsyN1dsa1ZGNDVFTDR3Z0lmdWM0SXNjX2EwU3M4XzR2R1Z6b0VTbmhsVU9IeHZTLWdCamw3a3c4NzRwZUItSVZHYWp2anVzN3kwazl4WUEwTjBlTURvVllZeHdBTlFxdWVIeU9ZcEtrcjlCd2JnMjd2eDltNF95cU05N1JBUnYwb0RJRnQ0SWpJQVhhYVByeXRmM0EzdWRxd9IB3wFBVV95cUxNU2RmY1lKLW1Vb1JISkZmVUFtbUV6ZlVNWEx0ZVRVcHJJeThyenBPOHBhamYwQWxzVnNIdUVBVHBWRXNmbzRYQl9naXRzZUJhZUhybzhQRjFUY2ZLcHBsNmpzZE5xTFZndHdtZWdCTXZ2RFdFYnJncnhBVUNHTE1uLXA2N0ZwczNqSDIwTjZaNC1TRDRxaWUyR29nNzV1a3RZVG90RG1SdUc1SEpWb1UxallwYUMzbnBia1RFMTAyRFljUmtFeURKSkJMa2ZZZDhXU0k4aTR4WmhjZGFtMGZN?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-10-30T13:11:00+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from The Times of India on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "b668ec2c69fb20d8",
-      "title": "The Disability Gap in Healthcare AI: From Bias to Inclusive Co-Design, Testing, Deployment, and Governance",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRnNFSk9nR244MEZXV1RuWmpWbnA0YnNsZlZ4OEFvMDlRdlUzMG9IZVFnald5RTZKaVV4Y05TbmV4a1R2c25ucUo1R3NiMno4VGxGZnZLX3JlYWQxZmcyc1U4VkVHZmhpUll0SWxiT3hYc29mUFptbGJLU1hLcHE4UlFQVW90VVllRU1oQXJIY0sydUhJTXNfVnpRSUpSTHlKYTFIYnN5dTRNOW0xRWRvdGpTdjFLYW9STmUyaGN0Tm54YnlGYXNWQnFpMkNwUFRTOGYwbmxpS0kxYjBNd0h2VTBkQQ?oc=5",
-      "source": "Petrie-Flom Center",
-      "publishedAt": "2026-10-30T12:07:30+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Petrie-Flom Center on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "f5a86b73bc094ce7",
-      "title": "How FDA generative AI device oversight may impact providers",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkY2NkZYbkhYYmJQcTJYR1RXYXBxVk1kUFZJMHBnVjYyZ2RZYlRWUFlRdXJ4bWxmRGZFbEZwcWI5RWlyTERydnljTnlTTTYzalN4eUF4Tm9ZU2FPT2NSTGZPUzhkWXZFWnpzYzdrQWZWNjc1R0ZGN3lfZG5PdmtlX0hLMHVKMnhtVm1WT2RtNUk?oc=5",
-      "source": "Modern Healthcare",
-      "publishedAt": "2026-10-30T10:00:00+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Modern Healthcare on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "c1b765e3fb3da2d2",
-      "title": "FDA and CMS seek to avoid regulatory gridlock over medical AI — STAT News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQWRMUXViNzhSNF8tel9zUFFWZXRPcTd5dnk1ak9rVmhMbEtGMFVyNkVOSE83X3FVSlVwRUF0M2JnRDdaT3BpT3lVQXlTM3FzVHNOWmdpNXhLS1d0UXNYYWRQX3hUTndrVnpmd0Q2bzBFZzJsY1AyRnpPZEdOZGRFM19BOTBUZ1JMaUQ0TkdHbUd1NEFQWnVBaVFEWUhlUnB6SlNWTklWRUFOc1MyTERHYTNvRVQ?oc=5",
-      "source": "UA.NEWS",
-      "publishedAt": "2026-10-30T08:50:07+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from UA.NEWS on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "8e60548e71674c45",
-      "title": "FDA, CMS scramble to avoid regulatory logjam as more states look to test AI in clinical settings",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRy1jVmpNYlAyVnFENy1NcS1NQUZQRUpvTXoybWhvYi1ySThET1JSbWpuYXBrRTNEMWJpQndmTXA0bFA0ZktZS1BmdjMxQW5BbTJHSGlWUmR3MU5pSkZsbnhrRmphVWtOOEt3aUI3NEVJTXR1c0hWTnJQM2lOMWZiQTZLd3RfRWYzWEI4NE11QmwxOGdPMU9ja0ZHYl9mTE1XbmJEZ3A5RQ?oc=5",
-      "source": "STAT",
-      "publishedAt": "2026-10-30T08:31:19+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "67558eb4ea296f91",
-      "title": "AI Model Governance in PV: E2B(R3) and FDA",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lRm42cnBDemNrbTFCbzhBSVczQ2hGTE5VcFo4NDJvQUFfNEJ4SC1vUjUxRWRnRHNMaWdpa09sT2lRcTJ2cDR3SnFyZ0dGekhISUdNdEpUVlJsaVh6Y2VLNWpfQjl1a3Z4Q3ZjTHZFMzdRQXNRSXg0?oc=5",
-      "source": "CASRAI",
-      "publishedAt": "2026-10-30T01:48:38+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from CASRAI on safety & standards in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
