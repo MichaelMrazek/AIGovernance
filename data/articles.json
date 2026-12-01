@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-11-29T20:35:35.736473+00:00",
+  "updatedAt": "2026-12-01T02:15:33.009491+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "ce5871988c6a87d9",
+      "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZBb0YydDZYVHZFcnY3YjZZcXZxVkhrakIxMFBUWmxPeTc1R0FsSTY4SzJKdlZ5ZFFQTkdGWXVoTUsycUhxckdtYTJiTnJwbXhYLTRYVVg5UzhXMmRIZVNhcHNtazR2WVk3a0NGVVh1dHJNWWlaYm51YlJVSTh4bzNhWVJxZkY0ZVVFZlpfWHpKZEhSUWNWNA?oc=5",
+      "source": "KFF",
+      "publishedAt": "2026-12-01T00:25:10+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from KFF on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "12b462c86a556eb9",
+      "title": "FDA Authorized Over 1,200 Medical AI Devices as Critical Safety Gaps Emerge",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWE5EY3ljWXJ4RXduekh5VE04eVFSNVRrSS1pSXdZMXdLSzNGMmNQeVRraDQ3T2FPLXIwcUxZdGU2TlFHV09vOGxxdHNyN3pSZENRVHFSTUlSaUJkUEZJaTNjeFJvX0lIUHRpc01EMHlualk4MFIyWUpaRVhVM1pLRVZQV3doWUV1S3JqNnhoLWdNOEp5U2k0eDFuQktwRkVS?oc=5",
+      "source": "Bioengineer.org",
+      "publishedAt": "2026-11-30T14:59:16+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "4aeba71f03394ecd",
+      "title": "Digital ailments: The risks that AI brings to the healthcare industry",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTBGSDZFQ2pXNTQxQTI0QUxvemtVN3M0U0dDOFdWM0tGRGJQS3l1WFhCZzJ1Wi05TExoZkE3UFlGVklJYm9KOTMzMWEtQi1NTHFrME9Fc1lXQ1JsLUlZSWpBZzkxM0FsNjFHLXUxbVBhOS1oUXlKTUhQYzVNZFZvY3pSOXdCcExQSjRvUzFYNWxwTzJWSmxZOTFLWWg3TUJGbHNn?oc=5",
+      "source": "SC Media",
+      "publishedAt": "2026-11-30T11:00:00+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from SC Media on privacy & data in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "4949222a73624007",
       "title": "Information Entropy and AI Framework Tackles Essential Medicines Regulatory Uncertainty",
@@ -21,6 +48,15 @@
       "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "02d73f1b6f113571",
+      "title": "Clinical Oversight Remains Essential as Artificial Intelligence Expands Across Global Travel Medicine",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTUV5eHIwM1JBVTBSOENGMXkwX3VxN3c1WG5aVnN4NExxRmgwaE4zY2xGQ0NtS191eU45MWxJRnZMSkN0TzZMZzRsZm9LbU1oZ1NQYTlTUHVqTVUxMVR3cVRnM05EOTM2TGJ4VHNfSjM5VE5EQTZCRHEzck8wUHdZZnZ6OEs5MFBONEpDUTctOGN0Z1RfTklSVzgzWFR0dXd0UkpWbVAyaW9JNjJ6Q2dXOXlCS1pUMkRIVnc3S3RCczJoZjk5?oc=5",
+      "source": "Bioengineer.org",
+      "publishedAt": "2026-11-26T03:04:18+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Bioengineer.org on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "900d9cf1d69f3925",
       "title": "Medical Artificial Intelligence Models Face a Persistent Validation Gap Across Public Health",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclZtU0xWZEpia0x5MUNDQ3huZHFnS09jRkVSbU9UNjU2dEozbkQxblI5X2JDSG1LMWY0ZG1UOFZUWVg1WmhWV1daNGI3Y2dZa1hBaWhxVjE2WWRWVl9DM3NHTEtnN0tHcE90SVN0SG5TMWN4YVhwYTdqWmNtNllDLTg4VTFfSHlENndfRmd1aGdnVlk0Ti1JeExtUE1UTTRaSnFLTmowVG1HNWVnLVRhQ3JtdUcwRVVu?oc=5",
@@ -28,6 +64,15 @@
       "publishedAt": "2026-11-25T22:22:44+00:00",
       "topic": "Health equity",
       "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "de65954a2dc2dbc9",
+      "title": "AI Healthcare Regulations in Vietnam: Compliance Guide",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVTNNazBpOFdzVmpNR0N6bHB2QmRnMktseUY0ZWlwTkpubWN3dFpuQUxJcXE0M0dEdmU1NVJRdlhrSEZFNVFQaGlNRUNRVlV2UWtHc3AzRko0MURSVDBjMDNab051dGY0V0dpYVVLWnZtNkVmcXc?oc=5",
+      "source": "Asian Hospital & Healthcare Management",
+      "publishedAt": "2026-11-25T19:18:23+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Asian Hospital & Healthcare Management on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "498279bbf8cb799e",
@@ -127,6 +172,15 @@
       "publishedAt": "2026-11-20T23:11:08+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Bioengineer.org on safety & standards in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "f2f61683b1231798",
+      "title": "AI Ambient Listening Technology: Key Risks to Consider for Healthcare Providers",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVUNXQTAxc3pUVDg2cFpyc3lVYV92M3lYUWw3WEQ5X2V4QnVwS1BvZ2pZblU2MmpVNmV0azV4b0R4eW9CVHlZTDlTUV9pN3pZWHpLd0E3VmZuTEJWQlZvUWdBaTVwejlRaVF0cl9uWGJxOEl2Q0JKcTg1bVNhekdZZjdDaXc4REUwNXZxbnNfZW9wLUJISm5weXRhLTI2R203YjZv?oc=5",
+      "source": "American Bar Association",
+      "publishedAt": "2026-11-20T17:35:18+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from American Bar Association on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "e9708c2647928f72",
@@ -442,15 +496,6 @@
       "publishedAt": "2026-11-01T10:16:03+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Hindustan Times on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "b3523227516740ee",
-      "title": "This Week at FDA: New ConOps for drug inspections, AI policy proposal, and more",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQTdVZnRTZ0RSS25VSVdhVW5iZTNxVTlWZEdGb1gzeXlFV3czYmNXQkhia0pRUEZWOEFkV2d3VlZ6SDJWclJPaGRNUk43WmExU2ZGYmVmY3FaTkpyU3VfaUViSHVCdkRDbzY3SzZ5Wk15TWxiU0ZLbWhoZlNnSER4d3JKeklZcHhaU290aWlxTUdXNWFvM3ZnVmxJek5jZzlITGpPZDYzN1pRNFpRVFI5Wg?oc=5",
-      "source": "RAPS",
-      "publishedAt": "2026-10-30T21:37:00+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from RAPS on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
