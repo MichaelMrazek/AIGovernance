@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-01T02:15:33.009491+00:00",
+  "updatedAt": "2026-12-02T10:55:56.368784+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "0b3f5dbe8347cf49",
+      "title": "What Does the FDA Validation Program Mean for BlinkLab (ASX:BB1) and AI-Powered Autism Diagnostics?",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZTlyZ3UzemhsWGZ5Y2pDOER4Nm1uRU11eHhSZkFtSktsS3hxMFp4N2N1WGVucGE1RXpqNFNVZ2xRNjJ1R0FOckVNcFktQ3NKZ3oxYTlDeHFscmNpeUh2VW9kZG1yR3ZVUVBWcERBZHlpSkF3MU9mb2ROa1JHMXhZZ0xleTlTTGpkQXdCV3N2VTBwdVdJZ3R0V053NmVTcXZjUEg4STQ1SmpsWVg2eHh2QmhBeDdMRFRaLVlueVlwc29PcTEzb1dxNndmU1R6Z29Tc09xNy1IOHNybGdUQlljVA?oc=5",
+      "source": "Kalkine",
+      "publishedAt": "2026-12-02T04:22:00+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from Kalkine on safety & standards in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "13ab74a50931f68d",
+      "title": "The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUVh4VEhBZHBzMTh1bWJNd3NSVEZCYUFZQkx5Um16c2E4M0I1YlI0OHBWWjdfWTZHT2tYSmU3VjFHdGFyOHhyX05wNGdsclA5bmk5Z2FNa3MwT19rdFpEdU96RDktanBoMmpVallhRFE1UlhHWkZiOHlmcWtTM0lVNEFvT0o0ZE1KSUVnRjhPVWNfT21FcGwxSG1B?oc=5",
+      "source": "STAT",
+      "publishedAt": "2026-12-01T23:01:08+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "ce5871988c6a87d9",
       "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
@@ -10,6 +28,15 @@
       "publishedAt": "2026-12-01T00:25:10+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from KFF on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "bc1f40017b621366",
+      "title": "FDA clears AI software that turns retinal images into cardiovascular risk assessments",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTjJxYlhpc05zY3NnbjBJSDdOeEIxOWRMcnFUVW5wZVlSaDNobVB5aUg1TXhwY3h5djdqa1QxekFIVjBGZnBKRlRmYmEtSHp3VVc4WFFsR3ZkUjlkZi15SjF3LUVuM1Y3NzloUmNSbmRTcHgtMUV5Q25DdGEyVFVFUkoxQzBwU2d2a2pnWmo1N2wtMXZSREs2WXZ4anhkSmNYVDVUZUpXQ05YX2paUUlBc0pMOTRhRGhBWnVucjZqd1VFTW9RalZIYWxGdHZpZDVZNXg3YWtKV3U?oc=5",
+      "source": "Cardiovascular Business",
+      "publishedAt": "2026-11-30T20:32:06+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Cardiovascular Business on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "12b462c86a556eb9",
@@ -478,24 +505,6 @@
       "publishedAt": "2026-11-02T15:18:00+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from Digital Information World on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "70754a47a2abdcc5",
-      "title": "EASE Raises $9.5M Equity to Scale AI Medical Devices in South Africa, Ghana",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEtRZEdrSkdZazVuakljX2pROFJFZWEwTUVrNlpVNWZkNHlBeFhhQjc5RW1WOC1saDVhNmNNeG52UDFzZWJxaUxPcFMwNDZMZW5oS3Mtck80WUVYalR4dzlUQjFTNlRrdTA1dFJNUGxnNmNpMUVtdV9Ua1Q3SGpZSGU3SVRPY25xTkdCMkRzQWNJa1JRUW9KOUZRTQ?oc=5",
-      "source": "Unite.AI",
-      "publishedAt": "2026-11-02T08:38:02+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Unite.AI on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "fa63e18e809efc71",
-      "title": "Responsible AI in health care | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemJvVFlNUDRkakItUjBkakJmMGdKTjVlUllqMFkzQVpxek9JMW41Q3hEbGpmbnpxODc3MDRveGhJb21VbTVVVU5kbC1CbHR3TW9EVWtGVWRCU01GLWVxZmc1azVuUU9lYlZhUTNBeHBTX0U4UWc4ZnBsWVlrbTRIdjJxUWRmaFFmazhwNlE0SnZpVVdPMUhZbklqMmIwMGI3NmdaUFBJS3Jod9IBrwFBVV95cUxOX29BSm5SbXpuRDNhdWJ3ZGpoU2lCYnpZOTkzTE1kNWVDRWZsNkFOc0txMWIyY0UxTWJISl93LWltWmRMRzJ6cXIxR3Zhblk5V1VCWG9yN3lRMkRocUJoRlE0Ni1DQ1BoaUJCUFhrcktyR1ZHYTBMd2ZwNTZsSVptWjhLT1FoTnlIdlNYTDlJak85STlpUGZKeU8wRDJaQTBDUGlKTjVhQXhyWVkzelFj?oc=5",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-11-01T10:16:03+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Hindustan Times on safety & standards in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
