@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-02T10:55:56.368784+00:00",
+  "updatedAt": "2026-12-03T15:05:15.687217+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "043e01dc56576b31",
+      "title": "FDA clears Mediwhale's retinal-AI CV risk assessment software",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1NvRkVFSXdLZXduNkVaYjJzS3FjUTdiaWoyemt5WnRrOXhQRzEta2ZtWGtueU93Rk42b1ZCbkJjbzNXcFUwUGZHUlR6QWZxcUVHVkZ4WUlMaG5DOGpLTktUdkNXOEZhMWtjcVFpR2NTbFd4c2Y4cTgzX2NESC1aYTBYLW9jSUR0WmZjT2l0WDh1QzFLMUtfVzF4M3VwQ2FxQ2E1M2YzVTRoZHRxZ1JtWjJmUTM?oc=5",
+      "source": "Glance by Eyes On Eyecare",
+      "publishedAt": "2026-12-02T20:01:35+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from Glance by Eyes On Eyecare on safety & standards in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "0b3f5dbe8347cf49",
       "title": "What Does the FDA Validation Program Mean for BlinkLab (ASX:BB1) and AI-Powered Autism Diagnostics?",
@@ -478,33 +487,6 @@
       "publishedAt": "2026-11-03T17:21:50+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from MedTech Dive on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "12558dc650af5e33",
-      "title": "Most AI health equity guidance is general and U.S.-based, Georgetown review finds",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQUxzbWVXWFJ3dXNfcUM2OHJlSDYzX3Y0X1ZCNURWYTQ1RGdzX3NoOF9fc3N2dVJ0ZTlFUDRCOFdfQ0RGdnJWRlZVd0hGeWg5a1IyUmx3RWtPRmRGVUI5M3NPNkxMNmFFYzUtOWcwaEVfdVJBMlF2YnZKMm9HOF9ZYUZ0ZDRZVWVBWU12SHBQSUNVT1pVZGY0WEc1bnhHNDJrXzltb3pWczZ1Qm5DM1prX09rMWYwSE50aEE?oc=5",
-      "source": "Medical Economics",
-      "publishedAt": "2026-11-03T08:00:00+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Medical Economics on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "52faa19f3500309d",
-      "title": "AI Could Help Ensure Health Equity",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rM0g0U3ZWYkZPalRuSlQwNEtvV1c5X2llUXBKa1h3MUp5elQ3TDg4eUU4OU56NTlpNU05WUJZeFJxUExZd25nVlJXcVM5cEF0d1hYb1FwTGNmRkVSVXFla1hwWjVDNW1lNW9RcWJrWE1xSVAyajVyd1ZB?oc=5",
-      "source": "Mirage News",
-      "publishedAt": "2026-11-02T18:10:42+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Mirage News on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "4dc074b919e2bee4",
-      "title": "63% Followed Unverified AI Health Advice, 58% of Millennial Parents Did So for Children, 42% Misrepresented Information for Privacy Reasons",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWtWeVRnZWpVLXA4V1hsZFhuMGE2UXlKRlZ2NS03Wm5zZFlqMEpxdll0ZTNmSDdZQlNLY3gwaXlUUTh0dXVkVjhybTJ0MlZQT29SdnZXM25Sd1lIOEoxOVFNYWFCdkJMaWpnZFF6OEQtNnJkQzBhc0RnamFocHhmUjFFak5qZHMydHFCZVF3ZUhneWprUUJGQURuVFl3bXJGVEg1SkxLYnE3eWxQTndKanQ5R1M?oc=5",
-      "source": "Digital Information World",
-      "publishedAt": "2026-11-02T15:18:00+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Digital Information World on privacy & data in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
