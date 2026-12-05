@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:54:27.110227+00:00",
+  "updatedAt": "2026-12-05T20:33:45.087970+00:00",
   "demo": false,
   "articles": [
     {
@@ -19,6 +19,15 @@
       "publishedAt": "2026-12-02T20:01:35+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Glance by Eyes On Eyecare on safety & standards in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "9cd6de67bfb03ba8",
+      "title": "First AI Tool Predicting Breast Cancer Risk from 3D Mammogram Gets FDA Nod",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5",
+      "source": "Inside Precision Medicine",
+      "publishedAt": "2026-12-02T18:43:45+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Inside Precision Medicine on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "0b3f5dbe8347cf49",
@@ -426,6 +435,15 @@
       "description": "Reporting from The Detroit News on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "678c9e70294a112a",
+      "title": "Critics warn of health data privacy concerns as Ottawa ramps up AI strategy",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQTRlOHlmVHNRdGtFOVdyVHp3eldvNE5xREM2aTJkZnZiLXQtRjVpU0pnQVItOTFydno4NkNnY2Fud0d0b2JmLXpmXzFrUXBGLXhZSjZlTWtLSzNDdW1Gb1ltQmloT3pWQWVpRVdGZFU1cUdEZ04zTDNvYzQyd3M0SWNB?oc=5",
+      "source": "CBC",
+      "publishedAt": "2026-11-09T08:00:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from CBC on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "6378c7023132f297",
       "title": "Healthcare AI Governance Market Size, Share & Growth [2034]",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTVZueG5IMVY4NWtOaVhjeENSaGZHbkRuS1pZdllVSlhXM2lfZFZSd3hvN3FVVVBfOUFhaXdsOGExNTFoSkE5VWw1ZU9BLU1NWjBzbWd2WlpGY255ZjNqTHEwdE9nVkk5a2FDMklZcGpybmVtbXRvbzU0RUJxNDYyR2ZndU4?oc=5",
@@ -433,15 +451,6 @@
       "publishedAt": "2026-11-09T08:00:00+00:00",
       "topic": "Health equity",
       "description": "Reporting from Fortune Business Insights on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "678c9e70294a112a",
-      "title": "Critics warn of health data privacy concerns as Ottawa ramps up AI strategy",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQTRlOHlmVHNRdGtFOVdyVHp3eldvNE5xREM2aTJkZnZiLXQtRjVpU0pnQVItOTFydno4NkNnY2Fud0d0b2JmLXpmXzFrUXBGLXhZSjZlTWtLSzNDdW1Gb1ltQmloT3pWQWVpRVdGZFU1cUdEZ04zTDNvYzQyd3M0SWNB?oc=5",
-      "source": "CBC",
-      "publishedAt": "2026-11-09T08:00:00+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from CBC on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "3c4cfce3b731e4e3",
