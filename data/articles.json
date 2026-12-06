@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:33:45.087970+00:00",
+  "updatedAt": "2026-12-06T20:35:58.358586+00:00",
   "demo": false,
   "articles": [
     {
@@ -10,6 +10,15 @@
       "publishedAt": "2026-12-04T15:25:45+00:00",
       "topic": "Health equity",
       "description": "Reporting from Legal 500 on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "2a869847fdbde491",
+      "title": "CMS AI Healthcare Initiative: Tech Industry Access Raises Privacy, Transparency Concerns",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1lpb25pVUhzQmUzRHZ1bUVvVmhWYmlfWW5KLUdHRU1rVi12dklieUdPYThDTzZYc29NeHBGdENTZkxVMU5JajZJQnh4WEF6bVZTOThGdlI2RFBHSkVSMGprVVpUbGQ4LXVIZ29lOGY1bTFfejQxQkFwMFJXekRDOW5kTFRaWWszOVRRVHlJdlBoZXR2M3FnYVBzdVQyVDUzakFYTmhMMGNFSTRWVV90SEZnYnpNdw?oc=5",
+      "source": "Telehealth.org",
+      "publishedAt": "2026-12-03T19:05:00+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Telehealth.org on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "043e01dc56576b31",
@@ -28,6 +37,15 @@
       "publishedAt": "2026-12-02T18:43:45+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Inside Precision Medicine on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "0956a8a983c505e6",
+      "title": "From patient voice to patient influence: the MHRA’s next test in regulating AI (InHealth Associates, 2 December 2026)",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPMTJaUG5oYU1hc1Q0STJlc2lwclhtdDN1U0xjVnQ2RGhPdHN5VE9HanBjVzRuZGthM3RIYjViODZPYW16RllNSER1WXNuOElPTVFTbGFVQ3YtOUFWbTJaTFFNXy1Nc2tIcW9NY3B0ekJxNEd1Q2RoWVo1dHlIQ0FSenJBbElVOFFnYjQ3NlJfOG5GNXZZODFDZ3V0SGVTZlRKTTVPdmJrUzNXZWFnM0w3UVFlM1pJY0hvZXpMMDZWaFVDakZ5Umwyek1LWWxZd19tZkFhellHWFBmczBwdUhYVlRHQmxERmNBU0FTUFFQQVFSeVF2Z2M3TEVQUmRvVHVlbVZwV2lFUEZDZWhUY0YzeHQ1U3VnQlZINkJfSXlWV1RUamFSTXBUU2g3X2M5U3FuRm1mZGowMEtzTlNBUUd4WA?oc=5",
+      "source": "Patient Safety Learning - the hub",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from Patient Safety Learning - the hub on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "0b3f5dbe8347cf49",
@@ -214,7 +232,7 @@
       "title": "Study Evaluates AI Generated Leaflets for Anticoagulants Against FDA Patient Guides",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDBiT0V5UkpwR01pUl8zV0tfdk1IS1lodXEycVZBQ2JReFRmNWc3TmszTmdNR2F5TkVkaDlTRVg0bXBZdFB4VHpWYkRpdi15T3Bpa0ZDb0lRRUZKMXNIdW5jWGZhN2g3VlRYeWtIcFVybFBvZ2xON2VoSXdrNlRRSEJVanlyYllQLVliSzRvN2t2dFBpOGwyTGhQbHN0c0tSRWRQWEN2VWl3VGxy?oc=5",
       "source": "Bioengineer.org",
-      "publishedAt": "2026-11-21T04:32:02+00:00",
+      "publishedAt": "2026-11-21T08:00:00+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
     },
@@ -354,6 +372,15 @@
       "description": "Reporting from Medtech Insight on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "bfb2b803637ca3bb",
+      "title": "Akara Raises $5.5M to Bring Privacy-Preserving AI to Hospitals",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWDQyQVRlVFRvRWdGdGRWU0lQQXZsRjBVNTFkNlQxR1AwZDIycW5CZ052ZWZDUGR2UnpfbGdxSkV3RXAxcnV1VXU3alF4RzV1bmNuVGlrTmkxd3hvOTFUMVdUOGRUS0V5R3plaXlCODlUS3BKXzRKRk1hal9BdWQwSUVYY3FyV0xDbWRGaUN4R3p2NjdBcG84UHNrTHNXR0hpcm4xNktyRUE3M1h0dDJQbWt3bnpOaExQMGU2YjMtQnB6X2xMNkxsS3AzbFU0dw?oc=5",
+      "source": "GlobeNewswire",
+      "publishedAt": "2026-11-11T08:00:00+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from GlobeNewswire on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "5ff9dc685e4155c5",
       "title": "Review Finds Only 13 Percent of AI Health Equity Studies Define Equity",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2ljTmdCQzN0aC1FM003SjZpal81bGdWX1Z2bDZJTDdydjdiTVFMMVFCLVlVdDJwN3FPek9BM1I4V3pBVW9mQ3RBLTFTelJ5TmkxMzduWnRpQzRkNGpfNzJrcGRsc0VJNmUyQVNsT0hBWkRNYWJRYkNlclZaN3R5WFBLQS1XdzBfdldub0RtREEzUHNiQU5PbTVOUQ?oc=5",
@@ -460,15 +487,6 @@
       "publishedAt": "2026-11-07T01:25:12+00:00",
       "topic": "Health equity",
       "description": "Reporting from Cureus on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "90d2a2bcedeba351",
-      "title": "Geoffrey Hinton likens AI risks to Chernobyl, urges FDA oversight",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0FVRkNLQ3VWMW5QQ1MydXpHZ240RlM4X3VxWUh6WV9QV0lqa2d5NWktZWkxVHNyRlVUX0xmaUt1ZS1GRDhGYWZTUXZFU200aHBoZ09XTXRicXQyc041aEM2TS11X1N1RENuN05TY0draHdWOURfamhGbHVmVWk2UWZ5Ynowc1NUX0NVdmRPblFidHhjUW5CM2txSDUyV20zNWVTSkdJVUozUXAxbk0zRQ?oc=5",
-      "source": "NewsBytes",
-      "publishedAt": "2026-11-06T03:11:15+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from NewsBytes on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
