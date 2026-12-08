@@ -1,15 +1,33 @@
 {
-  "updatedAt": "2026-12-06T20:35:58.358586+00:00",
+  "updatedAt": "2026-12-08T02:06:03.232860+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "c13c90ba4dc8d079",
+      "title": "Pros and Cons of AI in Healthcare: Balancing Innovation and Risk",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPamE2eHdKMzk3NWFleHlpSUUzYVN4WlpFcEN2ZjhISEgzTWp4bXk2aHRDNEIzSjNRaVd0RU9BWXFhdFZ0X2dwSzdvSWZwcTJnWGdJMERVZFQwWlJOVlQ2bUNEdjkwYzFMcGlwVV95eklvU0N3Y3YwYkhsX0FSQlNKSFNKQjlGWjNEOGRQc3BaWWJuQ1dTSmVEYm92V0V0d1FaYzBHZjQ0bjJrTTlnZlNZR1dR?oc=5",
+      "source": "HealthTech Magazine",
+      "publishedAt": "2026-12-07T19:43:32+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from HealthTech Magazine on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "87a4a5edd27fb66e",
+      "title": "AI Could Expand Mental Healthcare Access, But Safety Concerns Persist",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVE5wWG84RU92R3NzY1lVcDZvRThMYmxXVHI0dFZLNVM5b2tQXzdjWDJTMDdHVFdzNXJWTVprS1R6Y0hCb29TMjlrdHJ6TjctaHNydGFYNUo4NDg2X2tTd1BESTVCa1dBZmRROGs4X05jVkNad0hGTVN3Y3JNUmFTVE4yOHZLSVo2T0JLTHY5bXEwV1lfWTFIdnlPMjRjZWFMY0lUZ1JVY1NDUEZkVWJQLV92WWdvRjdF?oc=5",
+      "source": "BW Healthcare World",
+      "publishedAt": "2026-12-07T13:31:47+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from BW Healthcare World on privacy & data in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "96e0249a8b728af7",
       "title": "Artificial Intelligence In Healthcare: The Risks Behind The Promise",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORUR3T0owcDZzR2xjWlpoWWthN1VSQjNvdUJwT2ozYW1VdWRmVGlDaVlwS1ZJb0tuaHFGd2VXZXZvSjFpcnBBcjNFeUNmdVl3RkJfbTVPWEJrSW15R2dGSmZnWUZMSUxSZ2ZPYzBMYnBSU2tIOTJqVzJRdmJZc2l6d0NrblZZMXVUZ0hUWFd4MlhjTTRELWdNcWg3WGFsbGJkaHdDejlBdS1WLXdMUlMwcUttZ2tMYS1iSnJPN3lUM1V1LXRLcGJoczV3XzJBSG9SNnlNektlV1Y2dG5oX0J0bkNDcURvUzA?oc=5",
       "source": "Legal 500",
       "publishedAt": "2026-12-04T15:25:45+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Legal 500 on health equity in health AI. Follow the source link for the full story and context."
+      "topic": "Privacy & data",
+      "description": "Reporting from Legal 500 on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "2a869847fdbde491",
@@ -478,15 +496,6 @@
       "publishedAt": "2026-11-09T08:00:00+00:00",
       "topic": "Health equity",
       "description": "Reporting from Fortune Business Insights on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "3c4cfce3b731e4e3",
-      "title": "Parental Trust in Artificial Intelligence and Pediatricians: A Cross-Sectional Study of Diagnostic Preferences and Healthcare-Seeking Behaviors in Saudi Arabia",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOZ0dHZTZfbjcwVXNNMVVRLWY5dEFHWE1Ed1B6a1E5SzdsWDdiSFBUbXZoTnRVVVZSNGRlWEJQTVhHVUgtSC1kZzJ6Z2RtRms5YVpiVVhFaVhCREp6S2hxQk1EZUdzaHZ4MXUwUUJ2NDZCaVpjSDlpTU9WYjY5MVQ1NFM5ZmktQWYyZ3JLaGFYUlBoZC1jSmlPM0pnemRFaks0dnFDRFBLQzk3czI2OHhoRlpESklmZHlnVGQ5WDRsMVYyemZ1V2JWSEIydW5XQjNIbmw5cWpkaHFkUmdFR1QyLTlxaWNCeFJEblFMWnB5Z2FZQThrQ1ItdHZsdXBQTVlXR3dEQjl1ZGh1STdSX1FjQWl5SG0yTk12bHNQdlY4eTk4MkU?oc=5",
-      "source": "Cureus",
-      "publishedAt": "2026-11-07T01:25:12+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Cureus on health equity in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
