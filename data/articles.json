@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-08T02:06:03.232860+00:00",
+  "updatedAt": "2026-12-08T23:35:31.455929+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "3f1b8250b4791382",
+      "title": "CTBC Bank's 2027 Investment Outlook: AI Leaders, US and Japan Markets, and Healthcare as Three Main Pillars",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qcTVHWklCQTRYSHVNUXp6bnVPemVCeGFKM3lpYnhOamtmUjRaZ1ZjaG16RVJqVk9NZnVxVHViUDN3SEd3Q0tDcWhVdnNaN3JyazI4SGdBdTRUanRqMjV3YjhIV0J1bnlxVEx1Qlp5WFRnS25NWUE?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T10:55:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from BigGo Finance on health equity in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "c13c90ba4dc8d079",
       "title": "Pros and Cons of AI in Healthcare: Balancing Innovation and Risk",
