@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-08T23:35:31.455929+00:00",
+  "updatedAt": "2026-12-10T03:10:17.855662+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "eda17daecbe37b82",
+      "title": "White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTF5dnNvRldaWjZFVEhLMC03c2xxT25MSl8zcmotZFZQQVVZTTFITmRPMWpXbHlXSjBodEE0Qm1PMWc2LXQ4LTNnWWVXVFZ1VmFZRDdKTlpsVHJDbnRZWHB5LUVURERnbFM1MWdJT3EtUUR6bkQ5cE4xakZDOVR0dnlHcjJsb20xbjRxLU9sZm5pUnUtWDFORDJQSVhnM2hnQi1Z?oc=5",
+      "source": "STAT",
+      "publishedAt": "2026-12-09T19:46:50+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "169688a46df4c822",
+      "title": "Artificial Intelligence in Regulatory Assessment of Medical Devices and Drug Products: Opportunities and Concerns",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLTFEOU45aF9vOUtRQ0ZQUVFUUk1lY2U4ZGxJRzk5R2M3eW0tNFN6LUpteTJwdlRDVHk2VEZYX3Z2cTBTQUhfRTdwUmczRXlDT0dReFAyOGJXTXhFYWFad3BUdjIyWFRGNGRReU82dXJZVDNacWFTQ1JWZW53eDcwZW1CSm1mUG9wQ1gwdWdwUlN1THpUNzY1LVZGc0lXa0w4eTdYR29fbk1INDZzckNOOUVfcWxoMDQxSzJhRUs3TkxQaUhkT1NQM0plNGxhcUU3X2IzZGtRdGNOQ1JuTHZveXJYZlh1dw?oc=5",
+      "source": "Cureus",
+      "publishedAt": "2026-12-09T14:21:45+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from Cureus on safety & standards in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "3f1b8250b4791382",
       "title": "CTBC Bank's 2027 Investment Outlook: AI Leaders, US and Japan Markets, and Healthcare as Three Main Pillars",
@@ -451,60 +469,6 @@
       "publishedAt": "2026-11-10T08:50:26+00:00",
       "topic": "Health equity",
       "description": "Reporting from Queen's University on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "ccb333114c447d0d",
-      "title": "AI Governance in Healthcare: WHO Principles & QA",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01WGItaVgyYzBBVi1MaEVSZ0Z6RlhkR1VHdVFPZ0YtcFQ2ZXNNQjZmQUNqSjQ1VmJyTkFqWngtb251LXFHbFhqdlo4dGcwdUN2VnZCVklfWjNMWjBYX0EwQUQ5QQ?oc=5",
-      "source": "CASRAI",
-      "publishedAt": "2026-11-09T23:46:53+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from CASRAI on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "9d162fc4c85bc5a7",
-      "title": "FDA Artificial Intelligence Regulation: AI/ML Medical Devices, Pathways, and GMLP",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Tam1YcTFGYi1hM0xVY2FFZ0tjSVJnRjNLb1Y0M0lxblhJTWdXOG1obDc1QVlza2JsTkVXMVdBcG5VaVdESGppWE1PdFhLOFJ4cV92U2FnaTltbjU1akRTVVVvaw?oc=5",
-      "source": "CASRAI",
-      "publishedAt": "2026-11-09T22:01:13+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from CASRAI on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "03b0e0279f106eef",
-      "title": "Machine Learning Predicts Dental Cavity Risk Using Social Determinants of Health",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSzVkdWZybXFJRFZNTFBTOG82eE1GVnRSc2RrSWFxMjl3QmNmM3F5Y2NhVjQyUkpLX1RtVVg5alR2RDBzMzNFVUhHQ3ZXdWo5NEhHczIwS254TUZUQWpFcnI0dXdWbkJEMEloTlZ3cm9vcGFJdWZrTEM3bVVHQ21EYlEyOGxsNl9FaG5SQXVuU1BDamhjZXhjSXVKWExNbG1BbElWQ01CcXg?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-09T20:58:42+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Bioengineer.org on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "00a8788b14cc3a02",
-      "title": "DataMEDS AI Announces Corexa Pharmacy's First Commercial Sale of Compounded Peptides Under FDA Enforcement Discretion Policy",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNUGZ0U2IzLTZGRUMzYmtTRnhqdGJscGkwbDBFRWUwLUtPX19VMUN5V2xwOWoydXNxdGRkRko3VG1HZmlneFR5a1I5REEyNkJkTktYUzNid3pxZVJqLTVEZlVoblJpdUhNOXRDYWJJYS1TOFdOcDA1Yjl3Y3cxNzl1bjVpcVhEWGhBN1N3UWxjR2dsTktYOEU3QW94Wm1JVjFzOUNRVE4xV0pVSnVZMXFwdU5zM19paHZfamU3c2FZWUs3Qi01UnFjQWFXMkJVYXJva2F0Q3NoTEM5YkJlOXdZZUlWR3lLeTFpNzAzVnMyUzZWbkktNGVKMzlWa3Z6dVVqU09pUVRfX21GTzQ?oc=5",
-      "source": "The Detroit News",
-      "publishedAt": "2026-11-09T11:48:34+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from The Detroit News on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "678c9e70294a112a",
-      "title": "Critics warn of health data privacy concerns as Ottawa ramps up AI strategy",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQTRlOHlmVHNRdGtFOVdyVHp3eldvNE5xREM2aTJkZnZiLXQtRjVpU0pnQVItOTFydno4NkNnY2Fud0d0b2JmLXpmXzFrUXBGLXhZSjZlTWtLSzNDdW1Gb1ltQmloT3pWQWVpRVdGZFU1cUdEZ04zTDNvYzQyd3M0SWNB?oc=5",
-      "source": "CBC",
-      "publishedAt": "2026-11-09T08:00:00+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from CBC on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "6378c7023132f297",
-      "title": "Healthcare AI Governance Market Size, Share & Growth [2034]",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTVZueG5IMVY4NWtOaVhjeENSaGZHbkRuS1pZdllVSlhXM2lfZFZSd3hvN3FVVVBfOUFhaXdsOGExNTFoSkE5VWw1ZU9BLU1NWjBzbWd2WlpGY255ZjNqTHEwdE9nVkk5a2FDMklZcGpybmVtbXRvbzU0RUJxNDYyR2ZndU4?oc=5",
-      "source": "Fortune Business Insights",
-      "publishedAt": "2026-11-09T08:00:00+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Fortune Business Insights on health equity in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
