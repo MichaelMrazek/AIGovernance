@@ -1,7 +1,52 @@
 {
-  "updatedAt": "2026-12-10T03:10:17.855662+00:00",
+  "updatedAt": "2026-12-11T05:55:06.694225+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "af26607be8a7f50f",
+      "title": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcy02cHRqaWViY293aml2d3BlQnQyTG9BV0MtX2c0X1o2R0ZfbWN1T0dlTU9FMnJWbTZfYUlvUkpENndYdzRsV1ZveW1oTTJSWHdNQ3RHUjFmVWVOLU1vOFdGUmtMeUk3UjFqTVQtdVh0VTFYWUowZVZtNGFIbkhaWTdxUXFNSG51bVNhSk5NVldmOGVDR2JqNGxFZUFaeXdyUlVPQW00RENxbVdpYjFxcU5vek9xa0hQQ2c?oc=5",
+      "source": "Bipartisan Policy Center",
+      "publishedAt": "2026-12-11T02:08:02+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Bipartisan Policy Center on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "74359e0af2a7537a",
+      "title": "Ascertain Raises $24M in Equity to Expand Healthcare Administrative AI",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbk5FY3BUSzNsMDJLZFhOVnk1SFJRa1N5azVTaXV2U1V5cmRySUpKeWV4ZVdBQURCMHhkZlFSa1VXYXJwQTQzNy1Fb21pbVBWUlVJT3NIYm9hX2p5UFVib3FzX3I2TmxqVVQ5VG1WYnZWTkt0X0tzajlHZWMyZkZ2MmNId3pENzI4ZkVHTTNiYzVJN09YUkE?oc=5",
+      "source": "Unite.AI",
+      "publishedAt": "2026-12-10T15:21:01+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Unite.AI on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "7404a40b5bb1d99e",
+      "title": "Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOczl1UHk2U0pHU2VYZVllTm9URi1sMGlHaG5QMmxHbWltbVFCZUcyQnpKOVNfSGJVeUxnLTRsS3ZoaDNpOHl0NHBzUXJheUUtQXd6SjdDSDdIRnI2Q1E1VDBCbHRxM3ZPQmhxNnZCOWk4RmFZaUp0RGktQlJyWTFTTk52VXlRVVE2dV9FaXZ6WjFJTU5HTE1uUllxRlp6dGRJd01GVA?oc=5",
+      "source": "STAT",
+      "publishedAt": "2026-12-10T14:33:50+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "26ac920fc03a0db9",
+      "title": "Role of Artificial Intelligence in Dental Patient Education and Its Influence on Trust, Accuracy, and Misinformation",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTllWeXE1QU1VUVhZOHM3WXpyUnBIN2ZxNmpncXQ0cG4ycW9FMC1pcWk2S2lXRTlKSFRDTkVtc09xV0owbHRxbzl0MG9KVG4yUFdSUm1Id3BTcUtOVnVoeHZfb1pJWGxMNzFuWVV0a2VFTFJwMjZfUHRLUDdDdjFwaWNYR2xRSEpzQU1CNEhVdzEtd2dvamhiY3MxMFZLQUR3blJHZ0JTX1hZaUNMNDRWaUxWcGNVMk1kSUdsX3lBVHkya2ZZOE00V0ZsamFOZVNCT1BxZDlTdG1wZEZWbi12b0tuMmtTS0RESnpRa1dJRGlyazl0dndxaEhUZjRIdndzR3c?oc=5",
+      "source": "Cureus",
+      "publishedAt": "2026-12-10T11:36:32+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Cureus on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "8c9bb5b2bc0226f6",
+      "title": "Ethical AI in healthcare: Patient privacy and collaborative models in Türkiye",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjNrTnEzNHN4Q0pXdE15bFVmd2VrYlJTZFlRcnc5dmtlcFVMZTFIZ0R5YXpWMmN1WmJoMkIyZHlzTEhWR1BVb0tNTnVpRnRScjktSHp2dzNrNlZ1QnQ4TWtMOF9lMVJPNXhqcUFodTM1VUh3bzQ5TUxyUFNEM3hIem9qRWNHOE83Ui1sM2NTT1hFdDh3VjRDMkY3OUdaOUpkbjk1ZUNBdUpkMm9wZ0FQODlud1RpM2tsNDZZbDRLbHg?oc=5",
+      "source": "Türkiye Today",
+      "publishedAt": "2026-12-10T09:54:47+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Türkiye Today on privacy & data in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "eda17daecbe37b82",
       "title": "White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
@@ -19,6 +64,15 @@
       "publishedAt": "2026-12-09T14:21:45+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Cureus on safety & standards in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "1723d0f4fea955d5",
+      "title": "Health systems underprepared for agentic AI data risks, report shows",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHhhS3RnanhnVmNZdFVmdTM2SzZicTZDY0RISHZ6Yzl0a2p6dlFKcXZRRG9ONW5EUWtJOXVKWjNIOFprdmZIRV9kc1lydXp6MzI1OF9VS3RpckdfY1pZUGc4enlkUmlwVEdXUHhBQ0NGWFBGVEh3VjhLOGtxN3pNNWQ4aUpWakpiMGlzU3huWmp3SzJHcXVjeklTelNmcWF2NWY0?oc=5",
+      "source": "Healthcare IT News",
+      "publishedAt": "2026-12-08T16:30:00+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Healthcare IT News on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "3f1b8250b4791382",
@@ -424,51 +478,6 @@
       "publishedAt": "2026-11-11T08:00:00+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from GlobeNewswire on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "5ff9dc685e4155c5",
-      "title": "Review Finds Only 13 Percent of AI Health Equity Studies Define Equity",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2ljTmdCQzN0aC1FM003SjZpal81bGdWX1Z2bDZJTDdydjdiTVFMMVFCLVlVdDJwN3FPek9BM1I4V3pBVW9mQ3RBLTFTelJ5TmkxMzduWnRpQzRkNGpfNzJrcGRsc0VJNmUyQVNsT0hBWkRNYWJRYkNlclZaN3R5WFBLQS1XdzBfdldub0RtREEzUHNiQU5PbTVOUQ?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-11T05:05:28+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "c02fbd313b81be91",
-      "title": "Digital Health and AI: Key Regulatory, Reimbursement and Policy Developments",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRGpmWmlpNE9vYW1wX0VJUmFYWFpXb195UndHeUMyOUp0N3ZiM2JoNHl5ampPbk1adlNCTkVYX0tlVTNQYW9pTWFxQUdGTkxsT01uU0FKdHFWV1BlOHdTN1JOYUdkZS12WHRJN3FNQUpueWJUOE5ERUYwNDA5d25aWmZKMVVTdw?oc=5",
-      "source": "JD Supra",
-      "publishedAt": "2026-11-11T03:19:09+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from JD Supra on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "e04982adfaaf3f57",
-      "title": "The AI Race is Putting Patients at Risk",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYU1EVkh0azdUZGpyZU1sZUhxS3M3TExpcDExTmcxS1NpQkFUMzVPdDRJczkzYmtlZTVKR0RZZVBqVC1MR050clpEXzJiNEg3MXVkTEMxMXBtRksxNkJNdlBUbHpmUk9XX0lOTFZ5cGVCZzc1THpDbE9vaVhQNXRlUGJ5M0R6VE5yUVpOQ0NQc1A?oc=5",
-      "source": "Progressive.org",
-      "publishedAt": "2026-11-11T00:02:52+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Progressive.org on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "bfbb0d7d28df1aa5",
-      "title": "AWS pledges $100M in cloud, AI credits to close health equity gaps",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0UtOG9JWUktRzZ5dFpwUjk2MGJ6S0ltUHZxSERvWkpuYXVlNVVZRHpIbEhJenowWG1uMHh3aGtrMnhuVi0teWg2VWRycmdockNNZUcyZEdjR3pRY3VHZnNMOVZJcmU4RmotTjZNWWV4UzN2b3BxcVc5dU5Pcy1pTlVncVh0TWsyaGtUR3hKdE5QX1pMNHNuUk9n?oc=5",
-      "source": "RamaOnHealthcare",
-      "publishedAt": "2026-11-10T14:18:25+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from RamaOnHealthcare on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "c50a52966f641bf8",
-      "title": "Using AI (Copilot) to Communicate Health Equity: Outcomes of an Undergraduate Nursing Assignment",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUU3OTEtb0Jld21tdC01WWpLMGk1WWp4c0ZzcGxlUFcxNWJBSU5hSlgzdkZhSy0zVnhfSnV4SUdSRl9lNklmM2dtM3VNYzRVbWdTclM2MXE2ZEdGRkZjbDRDVElNVmcyUWxuVlNBS1M0aVJJek1HazNBUm4zM21sWWltWVM3V3dkTkxRTQ?oc=5",
-      "source": "Queen's University",
-      "publishedAt": "2026-11-10T08:50:26+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Queen's University on health equity in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
