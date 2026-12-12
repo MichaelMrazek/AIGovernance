@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-11T05:55:06.694225+00:00",
+  "updatedAt": "2026-12-12T05:54:35.851807+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "26b45317d287a071",
+      "title": "Review of 92 Studies Finds Persistent Gaps in Medical AI Bias Research",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2swTmJPLTduRFdsUGprbzlwS2ZTTDJqcEhpYzZGTkhXamxzbTA1R2RTQmtqOS02b21iN2ZPVHZobDBhQWtncnVScWliVTZ6WkwxWENHSGM5N2ViSk12aUhrWENfblZ6OHNPVW80TmJlRFBremRYRTdQd3NVSlNvMjNjd2g5Y09Ca1lfaGxvamgtSWZMRkp4MEdIYw?oc=5",
+      "source": "Bioengineer.org",
+      "publishedAt": "2026-12-12T05:48:42+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "213917ba099488df",
+      "title": "AI governance can help increase health equity",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOamJpVmYycTVPRm0yVmFXSEhJY0IwcnFQeGk3aU95UXF6emFVZ1l1OXlKeTZ4WTRoUERldG5XOVd3Q1FMaTQ5WkNwTWNZN04wY0RTeVJmNnJwTjVOdUhEa3cxUUVlQUV4VVppZDhaaHBZNHFST0RaajhsRFM2OEJRYm8yclF4THh2SWc?oc=5",
+      "source": "MobiHealthNews",
+      "publishedAt": "2026-12-11T15:04:22+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from MobiHealthNews on health equity in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "af26607be8a7f50f",
       "title": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA",
@@ -300,6 +318,15 @@
       "description": "Reporting from Legal 500 on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "b1be82caaafbcd32",
+      "title": "Tracey O’Brien: The Role of Responsible AI in Transforming Healthcare and Government",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXOWtSczVoUzJCdGNxa2FxQ3hLZ1FmYTE4ZGpmYml0YWpSbnVpNVV2S25wYURqQTB6N1N5Q3BlanJZSVMtYkR2SjdRRDZEd2pZMmF5TnBVOWJUZDRqTGxXcTZR?oc=5",
+      "source": "Oncodaily",
+      "publishedAt": "2026-11-24T23:55:33+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Oncodaily on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "2b5eb0f18e4ac7a8",
       "title": "Beyond the algorithm: addressing accountability gaps in clinical artificial intelligence",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWFscElpOWg1bmtJcnlUM2dNbnFndnVPcGlwSzNXRFFiWHFIX0lDSkRMU2xEZTFFclg0SjJ1SGxMc05lR3Y2Z0Q5SEpJMDJYQXhCOXZwNHJEUGE1V2c5N1N6cklqWG1aYnZTcC1qSEZSZWtWcXhtZzc3dXNiUC1GSVlGRVJpbE1Nek1GQWJqMk9WUkJfcFpN?oc=5",
@@ -469,15 +496,6 @@
       "publishedAt": "2026-11-12T14:52:36+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Medtech Insight on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "bfb2b803637ca3bb",
-      "title": "Akara Raises $5.5M to Bring Privacy-Preserving AI to Hospitals",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWDQyQVRlVFRvRWdGdGRWU0lQQXZsRjBVNTFkNlQxR1AwZDIycW5CZ052ZWZDUGR2UnpfbGdxSkV3RXAxcnV1VXU3alF4RzV1bmNuVGlrTmkxd3hvOTFUMVdUOGRUS0V5R3plaXlCODlUS3BKXzRKRk1hal9BdWQwSUVYY3FyV0xDbWRGaUN4R3p2NjdBcG84UHNrTHNXR0hpcm4xNktyRUE3M1h0dDJQbWt3bnpOaExQMGU2YjMtQnB6X2xMNkxsS3AzbFU0dw?oc=5",
-      "source": "GlobeNewswire",
-      "publishedAt": "2026-11-11T08:00:00+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from GlobeNewswire on privacy & data in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
