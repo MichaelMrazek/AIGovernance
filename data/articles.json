@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:54:35.851807+00:00",
+  "updatedAt": "2026-12-13T04:31:42.851717+00:00",
   "demo": false,
   "articles": [
     {
@@ -12,6 +12,15 @@
       "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "b7f7b5a451c846df",
+      "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT1laUzFOYU92WmVZU2Z2cWgyV1RXMDFmTWZnWkcyUERDSG9GMWhUYU9MWjlELU9WRnNOOE1Nd2stT2RMX3dLNkowdVBCSmg0TDNnQm1JZHN4aW9IbHY5Vk12YTlXdFF1ek1jbXkzc0swNGYtSkxfNzJURWMxS0lZcUhGWEI0WGU5TXh2d1NfU0IzQWVZdjZ4SW9Zb1YzS3FoeEhocjNDd3VsaVJQLTI3RGFuWQ?oc=5",
+      "source": "RamaOnHealthcare",
+      "publishedAt": "2026-12-11T19:29:42+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from RamaOnHealthcare on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "213917ba099488df",
       "title": "AI governance can help increase health equity",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOamJpVmYycTVPRm0yVmFXSEhJY0IwcnFQeGk3aU95UXF6emFVZ1l1OXlKeTZ4WTRoUERldG5XOVd3Q1FMaTQ5WkNwTWNZN04wY0RTeVJmNnJwTjVOdUhEa3cxUUVlQUV4VVppZDhaaHBZNHFST0RaajhsRFM2OEJRYm8yclF4THh2SWc?oc=5",
@@ -19,6 +28,15 @@
       "publishedAt": "2026-12-11T15:04:22+00:00",
       "topic": "Health equity",
       "description": "Reporting from MobiHealthNews on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "6456aa9701802f22",
+      "title": "AI Pulse Check: FDA's 'Super Intelligence' Keeps Existing Guidance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFpfdzViSW9pRDFzcVZDUnFkdDRpMDdzeHo1NEV5S213a09VazNiVmp3bE90SlZNUlZ2Uk5jWDJIRHdPLXVTY0RseHAyeVBHcUlsaGgzVnRCekdmajY4ZGxGUlZXVFVsYXp3dG1NdVhpWUNSbVh3QzdGSDFublpyTks4MElFc3FjY3h3VEdILWpTVTg0UzlzMw?oc=5",
+      "source": "PharmTech.com",
+      "publishedAt": "2026-12-11T12:59:55+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from PharmTech.com on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "af26607be8a7f50f",
@@ -478,24 +496,6 @@
       "publishedAt": "2026-11-13T16:30:41+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from Healthcare Dive on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "278c65498612970c",
-      "title": "How Public Health Agencies Can Use Artificial Intelligence Effectively and Responsibly",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ3hXd1F3VnVfUTB4cl8yZ1VoMy1VWDVBU1gzUUh2M3JxNnJRQzI2ZmF2YUc2Yk1qa1ZpYWxicnRQZU02OEFYRUxjN0g5MXhEVXFUYWY2QV9wTFNVbnhXVUpEQ0o2OV9fX1VIcFo5RUdVbUdOeDFsSXotTWFoYUFtX3hySXQ0b1FsYjlYSEtxWUdoVVdTcXVHWDk0UXlWWGQ2dkswWlp2b1BDTDdlLTZQelAwLWx2SUZRVXZhUmo1YWtIY3dyMVM1SWpVU3pKa2xZNlk3bk03YjlkMU40bkp4VFVvVEJGUQ?oc=5",
-      "source": "The Pew Charitable Trusts",
-      "publishedAt": "2026-11-12T14:59:26+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from The Pew Charitable Trusts on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "d0da895a1b250a2d",
-      "title": "FDA Finalizes Class II Status For AI Pap Slide Tool, Dementia-Risk Software, Two Vibration Devices",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNYldUbHFMV2VLdVRZblZ1STZXMWt6RVNVTmdGX1FhaVFuVG1KUVBpendGQzBzYU9OSWJWcHVnYjhFT2p0WEh0RW0zTXFubDNPVUNkQkgyMVVMaTdzeDZfYTBmRk1iYlpEUGI0bm5vcjdBbjMzVVBkby16YlN6ekJWb0hLd0VNampoMHQ4eW9kb0FhZWV0Q2NJeVNyZlpTdDZBMzgzUnlpeVE4dk9qRlN3aW5QcXBEdFdBUXZHU1BiRjJPVV81elZwLXRVNTJkQ3ZleUhKWUtrbmtrOEp4b3pTRUJ1YzlUbWVzbUtJaVBhcXZoZFFiTHF2NElFMlR5c05hQnU5UFM4eDdfTXZqVENHcERIME1VY3gyYTB3QTNpbk85OUFTNUtMQ1lB?oc=5",
-      "source": "Medtech Insight",
-      "publishedAt": "2026-11-12T14:52:36+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Medtech Insight on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
