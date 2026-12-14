@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-13T04:31:42.851717+00:00",
+  "updatedAt": "2026-12-14T03:48:14.800243+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "5b88e9e38cb20db0",
+      "title": "AI in Healthcare Needs Proper Regulation",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LMnpSU0w1TXlmVURvR2pWUkZQblZDZ3FxV3RQeDZ4dkQxNFJCV1AtbFA4eUx3amtRd2ZuTi0wQ1BkZUc2M1EySFpCQnluQU01Z1JGV3NVTDJnRlo1czFTcTJpMG9YV0M5UXBuWkVWdEstS0l4cFRGaTRlSEUxUQ?oc=5",
+      "source": "The Astana Times",
+      "publishedAt": "2026-12-13T05:37:45+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from The Astana Times on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "6ae0c79e9ae0ce58",
+      "title": "Adoption of AI in public health: Toward a population-level risk framework",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRi1FbEV1Y0pZUFdndlFpejhjajlHTzVzLUJKempia3pHLUFFTHJuNGhXaTFUZWhBaTFOMUJMU2hFOGtEcUMzdEFUVFZ1OEdzS2daZVZkRHhWbWRrWHhn?oc=5",
+      "source": "Nature",
+      "publishedAt": "2026-12-12T10:43:36+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Nature on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "26b45317d287a071",
       "title": "Review of 92 Studies Finds Persistent Gaps in Medical AI Bias Research",
@@ -487,15 +505,6 @@
       "publishedAt": "2026-11-17T02:33:57+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "a6ece7fef3faa9af",
-      "title": "Patient comfort with AI’s clinical decisions tied to provider oversight: Gallup",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFp5RE1tZXFuaWdua043c2M2VzdDd0tqT21rcmtFcDQwU0gwaVVQa09VcV94dUZVOGhmaTBpTU12U2dTZU0yXzBuOVlkZy1teTFWV3FhZGY2S1VTNElSOTdJSjAxTzJIdG5FNk0zMkE5RFNjQzdmRkthLTY3S3VXSUhPRjgxekFaZzF5aGhNOGdjZ1pENl8wdXMtUXlkMGJ0Sm5wWkVoemRLUTlKVVRwaHB6RFRuUVg3?oc=5",
-      "source": "Healthcare Dive",
-      "publishedAt": "2026-11-13T16:30:41+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Healthcare Dive on privacy & data in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
