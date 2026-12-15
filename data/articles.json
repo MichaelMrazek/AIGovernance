@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:48:14.800243+00:00",
+  "updatedAt": "2026-12-15T10:06:24.754235+00:00",
   "demo": false,
   "articles": [
     {
@@ -55,6 +55,15 @@
       "publishedAt": "2026-12-11T12:59:55+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from PharmTech.com on safety & standards in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "76b720547d5d2f83",
+      "title": "Healthcare AI Data Privacy and Security Regulations in Asia",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VVE5VZXUzbkYxTUVReGFrV2x3czAwclhBYTduNWdkMk51RVpoby1RRy1DSVItclJUeVZkZ3ZaVGwyV2hzb1NDWDJldXBOQkxJSlB4V1F3MEZKeGZKSW1vZ1FqaEZUaVNJekhic1ZxQXBJamM?oc=5",
+      "source": "Asian Hospital & Healthcare Management",
+      "publishedAt": "2026-12-11T12:18:26+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Asian Hospital & Healthcare Management on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "af26607be8a7f50f",
@@ -363,6 +372,15 @@
       "description": "Reporting from Oncodaily on health equity in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "114e849e19842514",
+      "title": "Smarter healthcare, unequal outcomes? The risks of AI in southern Africa",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnhCMWFhbV82bGNBS2lrclRnQmRRUnBXZXVvNml1TFBOSF9jZDR0QTRIdWYyQjh5VExuMENUN29BSDNCbDh5QXN1dGFfRjVhZDFjeW5MZGtWR2xjd3VTNXVFRHRkMVByTDVUZ2VZOWNUMXdHWFM3MGlLOFhGN3FJMjAwNzl4MFdUanhYN1BWOWJrQkJ6aFE?oc=5",
+      "source": "iAfrica.com",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from iAfrica.com on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "2b5eb0f18e4ac7a8",
       "title": "Beyond the algorithm: addressing accountability gaps in clinical artificial intelligence",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWFscElpOWg1bmtJcnlUM2dNbnFndnVPcGlwSzNXRFFiWHFIX0lDSkRMU2xEZTFFclg0SjJ1SGxMc05lR3Y2Z0Q5SEpJMDJYQXhCOXZwNHJEUGE1V2c5N1N6cklqWG1aYnZTcC1qSEZSZWtWcXhtZzc3dXNiUC1GSVlGRVJpbE1Nek1GQWJqMk9WUkJfcFpN?oc=5",
@@ -480,15 +498,6 @@
       "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
     },
     {
-      "id": "df490bf0fdb9a8f0",
-      "title": "Smarter healthcare, unequal outcomes? The risks of AI in southern Africa",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSXJ2eWNmanhZUklOMU91QV9HcG1uNWE2ME5EMWZGNFpyb3Vpb3R6QUNFRmJTZXY0YjY3c2lpNklTdjRRdzBMSVBfR3h5LUNTaEUzczFMQ1dUV0dmcHNrVndNeDBCZnREQnhnR0xVcERYNjFGZm96WEc0OWRvYUlpUWlBdVI2bExRM01od3dZWllDcWdVbVJrYU12TEJGOGQzaGg0OWRPSjk?oc=5",
-      "source": "The Conversation",
-      "publishedAt": "2026-11-17T14:48:54+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from The Conversation on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
       "id": "7bdca6a929c01052",
       "title": "FDA Launches Super Intelligence Hub, Details AI Governance and Internal Modernization Efforts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGM2b3A0MmY3NWRCd0lLLV93S0h3Z0lCLVNtUDB5bUpLQnlGM1RJZk9UZ2lQek1lUTBoMVdvYnJGeEE4ZWRoZFFtZjh0Qlo3NURJZVVwYjFRUHpYVjNwcmFJTnVIb3RVNXF0MXZfMVFTaEZGOVhCcDh2YUZpVG0wLXFmY0xPU0NsQ3c1c085SjRQUS1CWkllWjQtWkNWaWpUWWI1YlRWWFJMNUJjYXJmZUxSU3dPRzRQ?oc=5",
@@ -507,5 +516,5 @@
       "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
-  "warning": null
+  "warning": "Some sources could not be refreshed; previously collected stories are retained."
 }
