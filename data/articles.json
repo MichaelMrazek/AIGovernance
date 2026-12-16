@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-16T05:58:30.638229+00:00",
+  "updatedAt": "2026-12-16T21:07:21.744951+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "771da8a55968fce8",
+      "title": "US lawmakers propose an FDA-style agency to regulate the AI industry",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VQjdHdnNDUG52U0RaQ29SWVpxa0dvZTJwa3JQUWZCTDZUalpFQkJMSElVLUg1T3gxQ1R3Ul9XZ0JQLUpScDlMZ2RvczlWVk1uUWd5Umh3NXRiUlFQUGppbFhzdlcwMlFlU0gycUdEZ0RqV0dBYm1r?oc=5",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-16T13:07:16+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Crypto Briefing on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "667cbb60837433bd",
+      "title": "Rep. Greg Landsman Plans AI Bill With FDA-Like Regulator",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HQ3VmOUtMQU9ZMUI4Rkxham9DUWkwc25qMHhIRWpXd2FGa0pTYjYtcUpVTTluTGNjYTgxQWtrS09pdVpkWlRNVjVvZFdzQUlab1lFazdIUjBtSGs?oc=5",
+      "source": "TOKENPOST",
+      "publishedAt": "2026-12-16T12:58:37+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from TOKENPOST on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "d57f2ae4068d3cbd",
+      "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNlBmem5UR1F5UjFNbDRxVVJJV214aEoyOHJCUjRnNGM2SUNfeExmRjlxNTVaeG1ldEVSOFZOZDk0aVk3ckVlT2FUVUo4Y2RiaWdmTkhteGEycFJjSE5FamNJUzVoMmdQZUtxUHJKNlpTZ9IBd0FVX3lxTFBndHRzdkRkX3hFZkNCUzg3VjQ4eGJfVnd3SUF2cVVWelNWd0w0eE8yRmxfTEZVV1FBM3dyZ1BfLWdEaTVNWjJENzVwbDIwVkRyTFVHUEpib1FMZHZnUmwwTE5CWE5PSHBmdFlQUVRveFZxYmVfWHBv?oc=5",
+      "source": "CNBC",
+      "publishedAt": "2026-12-16T12:50:01+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from CNBC on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "136647a740fb7e20",
+      "title": "How Epic is helping draft legislation in its home state to oversee health AI pilots",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU196alNZTGMzRHVXUVlNZkdNblZXQ1pPeURDUENYQlJOVWlYVWxLd2R2dEZ3U2oxWXVZaFhLZm5HWDRuRnV1LUhmMkVObHFIaTdOYnlLV0kxNFZ5NE90eFpZUW5Ha3NQRU9wckpkZE1qWk90UmN0ejRpQ053Z2JLQzQtSmhTczRLaUlMWXVUZw?oc=5",
+      "source": "STAT",
+      "publishedAt": "2026-12-16T09:32:08+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "5b88e9e38cb20db0",
       "title": "AI in Healthcare Needs Proper Regulation",
@@ -181,6 +217,15 @@
       "publishedAt": "2026-12-03T19:05:00+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from Telehealth.org on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "22445d5cf568d657",
+      "title": "WHO highlights responsible AI governance as a public health priority at RC73",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSm5DUkhVbkRFZmNEeVhEX3JiaEdrSEZwcnBuRlVncTh2TV9IbDdVZkVsc2lCS2NPMFl0Qnc4OURTNzQ0di04TnRMVW9aUXppek50S3BRM0ZtOW5CZzZKdzhPaU5QSGNiWFFwOUExX2pLcUYwN1gtT3J6V0U0cGxEUjA0dTV5SHg3OHF1dHVIX0Y3cE1iY0tNUFhBZGZiUVhxZHFJWWxVbWVIZjNJOFZ5dlR3QmdCdmhT?oc=5",
+      "source": "World Health Organization (WHO)",
+      "publishedAt": "2026-12-03T18:46:13+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from World Health Organization (WHO) on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "043e01dc56576b31",
