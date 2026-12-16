@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:06:24.754235+00:00",
+  "updatedAt": "2026-12-16T05:58:30.638229+00:00",
   "demo": false,
   "articles": [
     {
@@ -228,13 +228,13 @@
       "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
-      "id": "70499ce3e42c544f",
+      "id": "93335bf39de9f69d",
       "title": "Hyperlink InfoSystem: Developing AI-Powered Healthcare Software, HIPAA-Compliant Applications and Digital Health Solutions",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcFR2OUk5a2RUZnVVelV5ZDZESDRrRlhrSHVCUXlqdzVuMGQwcjg5NFA2WVhxTzAtUU9FS1pfQTBnbVBMR0V6YWNWTzhybTFLQnpwUGdOTDY3aHZrVWkwWktHU2dXQVl2NkVBSVhwb1pTSlNJd3hPYWRHcU9JbEZscG9hVEpQV1RpVFljbUVXY1AtcWJ4UmVqeHJCbzdhYnRodUdLY3h3aHpyZUU2c1FZaVBaSHZnQ2RWRzBJcHYtOUVQbGNJa3pTVU10d3kyYUlEbExQSnRnVzZoUEpnbWJld2JiZG9naTEtSlNFRkZHXzN3VWphLU42WVdPRE1wcWduWUt0enJnSQ?oc=5",
-      "source": "PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTENHT0ZrZTVkWXMwZUFoVmVqZ2lLTkxiUzVMT2UzdUJGZExKb0UtOFlNd2pKSkpnck9LYmpVWDA3ZFEzYTNRUW9ULTBXWXBaZHhaQXJGOVhIbjBDeHpOekdvRmV4OWxxT2RISmxMQlV2R0VnM0t1YVNRaG01SXBETVY0UXl3UjRtNXREZHZTUFYwOHMtdWRwcklGdS1jelJuR0RuSjl1Ymk4YXRIbW5WY2hvT3Nhd19CS3ltb2RLbmdjbUUxMW1yZ25pWTZ3TDdrZEFOM2JzREd4R08xLUdTWU1jUVh0RXNpZTRzdzdSWnU0YTBLbzJ2dEtNY0pnbGpvSzFVTDl2V3oyQQ?oc=5",
+      "source": "PR Newswire UK",
       "publishedAt": "2026-12-01T13:30:00+00:00",
       "topic": "Privacy & data",
-      "description": "Reporting from PR Newswire on privacy & data in health AI. Follow the source link for the full story and context."
+      "description": "Reporting from PR Newswire UK on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "ce5871988c6a87d9",
@@ -271,6 +271,15 @@
       "publishedAt": "2026-11-30T11:00:00+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from SC Media on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "5a9985b3876d32ce",
+      "title": "AI can aggravate medical bias against women, domestic violence, MPs told",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnA2WEJKeUdwMzk3a0NoZ2xQZ01QbWN4amVWR3ZOUzBCSWx3cm1uSlU1djBsczBEYXFLYW1PSzE2UnhnNWQ1Y2F3cTh5ZWFCRldWVmw1RG5Xa0EybGxoTW9WeWtFRGtFTUhyNmVsQXpHUjlRS0l3ZWNYX2FKSlExLVBVMjhidmNmQXVSS1plX3d2dVBUR1YxVXFEdGlJR1g0QjBJdlBfOVBpeUN1ZVJn?oc=5",
+      "source": "CityNews Toronto",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from CityNews Toronto on health equity in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "4949222a73624007",
@@ -516,5 +525,5 @@
       "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
-  "warning": "Some sources could not be refreshed; previously collected stories are retained."
+  "warning": null
 }
