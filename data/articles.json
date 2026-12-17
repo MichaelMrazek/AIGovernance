@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-16T21:07:21.744951+00:00",
+  "updatedAt": "2026-12-17T17:56:12.771447+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "597654239af5452a",
+      "title": "STAT Health Tech: Epic's lobbying over AI laws in it's home state",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa0FYZWdaVkNXbVhTNkw1ZkNvSE1wLTFEZVl2X2V0SFhGMVBqV3RTV3FlYVlITU85MUVhVGlWMFpKa08zLVBYQlFCUG85UkdUMTdVcUd4Ri1ZVGI3anJPeE5JeDlVZC1jd3h6OWo1QUlkVkJvLW5ZcHExTFQ2Zzgtb19n?oc=5",
+      "source": "STAT",
+      "publishedAt": "2026-12-17T14:02:23+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "771da8a55968fce8",
       "title": "US lawmakers propose an FDA-style agency to regulate the AI industry",
@@ -28,6 +37,15 @@
       "publishedAt": "2026-12-16T12:50:01+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from CNBC on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "c35ea34fd3171279",
+      "title": "Federation of State Medical Boards Proposes AI Oversight Framework",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObG54dEZZS0ZRdGY4Vk1UYl91eGZkQjlJdEdJSEdRMW94enYwXzJTeHhhR3lUYmRuTWU2OUZXaHEzS1hOUlA2ODFkbkZIdUtqRHpmSHZFVzA1Y2pPbWtSOEg0V1hBemFhc1E3em82UVpuMmRtZUpFcGJkcFFxU1VxUXl0U2tsUF9MN3JqLQ?oc=5",
+      "source": "The HIPAA Journal",
+      "publishedAt": "2026-12-16T12:28:49+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from The HIPAA Journal on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "136647a740fb7e20",
@@ -246,6 +264,15 @@
       "description": "Reporting from Inside Precision Medicine on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "8fd49ba90274ad7c",
+      "title": "Can AI build more shared power and trust in health for Black communities?",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0pMMnJVVUl2aDBxdU5nMU1TUzRydVBOVEFPYW9raWpraXBRaXV0Z1cwN1NNT2R1eXg3YXNoUkh6Qmo3T3MxMVNmb1hIZXo2TlJXOWFWX1Y0VmsyQWN5WTZmdFNJNUFLVURSNlVRLXMyX1NnSnQ1anRFLUVETk1IS0Q2X1QxLXVxSVJOOFNLLWVnak9kQlFHd2lfUy1FWjg1ejNrTWpMREdYdktB?oc=5",
+      "source": "Brookings",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Brookings on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "0956a8a983c505e6",
       "title": "From patient voice to patient influence: the MHRA’s next test in regulating AI (InHealth Associates, 2 December 2026)",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPMTJaUG5oYU1hc1Q0STJlc2lwclhtdDN1U0xjVnQ2RGhPdHN5VE9HanBjVzRuZGthM3RIYjViODZPYW16RllNSER1WXNuOElPTVFTbGFVQ3YtOUFWbTJaTFFNXy1Nc2tIcW9NY3B0ekJxNEd1Q2RoWVo1dHlIQ0FSenJBbElVOFFnYjQ3NlJfOG5GNXZZODFDZ3V0SGVTZlRKTTVPdmJrUzNXZWFnM0w3UVFlM1pJY0hvZXpMMDZWaFVDakZ5Umwyek1LWWxZd19tZkFhellHWFBmczBwdUhYVlRHQmxERmNBU0FTUFFQQVFSeVF2Z2M3TEVQUmRvVHVlbVZwV2lFUEZDZWhUY0YzeHQ1U3VnQlZINkJfSXlWV1RUamFSTXBUU2g3X2M5U3FuRm1mZGowMEtzTlNBUUd4WA?oc=5",
@@ -361,6 +388,15 @@
       "publishedAt": "2026-11-25T22:22:44+00:00",
       "topic": "Health equity",
       "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "de65954a2dc2dbc9",
+      "title": "AI Healthcare Regulations in Vietnam: Key Rules | AsianHHM",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVTNNazBpOFdzVmpNR0N6bHB2QmRnMktseUY0ZWlwTkpubWN3dFpuQUxJcXE0M0dEdmU1NVJRdlhrSEZFNVFQaGlNRUNRVlV2UWtHc3AzRko0MURSVDBjMDNab051dGY0V0dpYVVLWnZtNkVmcXc?oc=5",
+      "source": "Asian Hospital & Healthcare Management",
+      "publishedAt": "2026-11-25T19:18:23+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Asian Hospital & Healthcare Management on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "de65954a2dc2dbc9",
@@ -550,24 +586,6 @@
       "publishedAt": "2026-11-18T03:21:18+00:00",
       "topic": "Health equity",
       "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "7bdca6a929c01052",
-      "title": "FDA Launches Super Intelligence Hub, Details AI Governance and Internal Modernization Efforts",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGM2b3A0MmY3NWRCd0lLLV93S0h3Z0lCLVNtUDB5bUpLQnlGM1RJZk9UZ2lQek1lUTBoMVdvYnJGeEE4ZWRoZFFtZjh0Qlo3NURJZVVwYjFRUHpYVjNwcmFJTnVIb3RVNXF0MXZfMVFTaEZGOVhCcDh2YUZpVG0wLXFmY0xPU0NsQ3c1c085SjRQUS1CWkllWjQtWkNWaWpUWWI1YlRWWFJMNUJjYXJmZUxSU3dPRzRQ?oc=5",
-      "source": "OrangeSlices AI",
-      "publishedAt": "2026-11-17T03:26:42+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from OrangeSlices AI on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "ce6f86742ea08063",
-      "title": "New Framework Proposed to Govern AI Hallucinations in Medical Care",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM0k4MjJaeTM3YkR0YnBZRGFWeUFNSWRYYU85d052cFBhekl1X2VlN0FCa1h2Rk5rUWx6azFiWU5KTnpZamNxRlV0alNlcnlrZ0NmMTNGdGJGMVNHWTZ6dGpXRm5UVVdvVkhxbWxxYjJyVW1WUmdNMWlHUkFlZzZVX193LTlBRjlaemJ0SGFYc0NwMWFvOWc?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-17T02:33:57+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
