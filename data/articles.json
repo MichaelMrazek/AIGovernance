@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-17T17:56:12.771447+00:00",
+  "updatedAt": "2026-12-18T17:43:46.341870+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "404504cbf2bcee16",
+      "title": "An Open Letter to Acting Commissioner Brenner: AI Is Already Reshaping Clinical Research, and Standards Are Missing",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWmJfSlA3SWpQcHI3VmdoaWM2Z2IxNjYwU09nTkFMdkhua3lYWVRBWWdyUWZ0bUNkczEyaGJ0ODE3bDlablRrR2o4bTlGQnFHd0c4YnJpbWNtY0pMdERyTVJ2ZkZvQ1FzNks4RHdVdTdZNndUd3NlekJxbndUVFBtV3pKYnQ1WXlFUnF6bmxvanBzOVpGTzBPOGl2Rkt4azZ3MHlGMlpfSnFVZHg0X0l3NDZCZVVHNzZEaGNlQ1laYld0MWtydzNJYkpqUzFlYTVWdGVZSDYzcU05Tnc1RHNnRTZ6U2NfamRENHNFNGp5VG5HQQ?oc=5",
+      "source": "The Clinical Trial Vanguard",
+      "publishedAt": "2026-12-18T07:49:35+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from The Clinical Trial Vanguard on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "17522d12bf708b26",
+      "title": "From Pilot to Practice: Health AI Policy Grows Up in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclBvblRLVlRobXFiSktST2VVZ0ZGNmNSTHZzdFdBOWxjTWF3dmJPOUZXbFNFSW1LSXh4VWIxVjZVWDdKSDhpTnoxYVVYX2tfbTNhN05GalJfSENoSl9iSkpvZ194LVA3bmJoZ1ZIcTdzWUp2Z2FtdFZMYWMtQnVGdjRkVzh3TTAzZ0dybzdGeXVxVWdJV3BLRGYxR2s1STYya2JvemNaN3VmUERhZE9XYW8xaUl6R05BVlE?oc=5",
+      "source": "Manatt, Phelps & Phillips, LLP",
+      "publishedAt": "2026-12-17T20:30:09+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Manatt, Phelps & Phillips, LLP on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "597654239af5452a",
       "title": "STAT Health Tech: Epic's lobbying over AI laws in it's home state",
@@ -10,6 +28,15 @@
       "publishedAt": "2026-12-17T14:02:23+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "750913dbc7793aa0",
+      "title": "AI Trends For 2023 - FDA Regulatory",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb2FnNWpDUjFGMFRERzlocW1DQzh6cE9BYkRKaC1TNThJZzBKT0hIZTVvbnVTTFZnaXU1V0Z5SXJ3Y2FwN2g2amczcDI5Rzk3ZFhLVjc4bU5ERjd6UGpteWtDR1NiZkxxWHc5eGgzV2x4VjF1OGdXaHFNSFo0dFN1RGhXRkpqbFluMzg1RGdjVTFlTXdxNU5TNi1BRzc?oc=5",
+      "source": "Legal 500",
+      "publishedAt": "2026-12-17T04:39:03+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Legal 500 on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "771da8a55968fce8",
@@ -70,7 +97,7 @@
       "title": "Adoption of AI in public health: Toward a population-level risk framework",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRi1FbEV1Y0pZUFdndlFpejhjajlHTzVzLUJKempia3pHLUFFTHJuNGhXaTFUZWhBaTFOMUJMU2hFOGtEcUMzdEFUVFZ1OEdzS2daZVZkRHhWbWRrWHhn?oc=5",
       "source": "Nature",
-      "publishedAt": "2026-12-12T10:43:36+00:00",
+      "publishedAt": "2026-12-13T01:46:42+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Nature on policy & oversight in health AI. Follow the source link for the full story and context."
     },
@@ -550,42 +577,6 @@
       "publishedAt": "2026-11-19T05:54:44+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Medical Daily on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "afac8fc4d81adb47",
-      "title": "How FDA’s Human Foods Program Is Using AI to Support Food Safety Oversight",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHhha2NwNHlCODRxOGFQeE5iYVZ4d3M1WFdKcmpEOFJRVlhyWk02UEF6R2FOMnd0UEdFTWFjOU5lNzAzWlJxdmgxazVSRDZydWpvUWoxb2ZqOUhjVzdXSzlObFJ3ZGJod2Z2NHg4WWdNcDFEdktSMlpzVzVabFl2VGNuNFlZNkJfUUhDc3lOWnBYUGtSTDhveWtpVWVqOV9vdnhiTVRaMTlVWll3cGVHUkVkbmZCblU?oc=5",
-      "source": "Food Safety Magazine",
-      "publishedAt": "2026-11-18T12:57:03+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Food Safety Magazine on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "330f6b0d26367885",
-      "title": "Part 3: Building Responsible Healthcare AI: Guidance For Developers",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcXdpV0JrZm94ZkNWX19lbWVCbnctNXhtM1I0UEgybjYyd0JSX3YtdjFPMEt6THhuMVpNckdQdnVkOVlhY1FPUkduQ0ZYTGFnNVd6d2FWa0NNWTctZy1CNUF0NGVmTE5rbENteXVJSEJTRGxxaDYwTURvUXprN25XNW1PWVloYlM4Smp2NV80anNadVRuUnV4Qzl0QUlRMGc3dzZFY0hxcFNxWTZIMTQ4aVNDcXk3QV9fWDNxcWw5MTRyRGdRSmVPOUFmdzFjU0dzRXFkMkppaUxvQUdoakFz?oc=5",
-      "source": "Legal 500",
-      "publishedAt": "2026-11-18T10:23:56+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Legal 500 on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "fecd4fefd7e88712",
-      "title": "The proposed reform of the Medical Device Regulation and its implications for AI-enabled medical devices in the EU",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wZmVKUThyVGdvcm1LNjd4Y0oyTm9wQ29ZTElLdGhXSENfMGQyUWxRTjNhWDNHV1B5VmNJNlZRcVFaeXpzMkJPQlhXYkZlSzdZV1ZEcVpyX241XzZIQldn?oc=5",
-      "source": "Nature",
-      "publishedAt": "2026-11-18T10:10:52+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Nature on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "3fa7a6b233471304",
-      "title": "Perspective Argues Narrative Medicine Counterweights Algorithmic Automation Bias in Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkdJeHNVdjU1M1ZsRUdFR3lNSmt3N3ZraThaYkVqZEJmUEE4NzVOamdnZ1RFajdrcFRxemJqSlVmOTZUa1RIZFg0OGpYWGpJVEd6UklucVg3aXVXa2s0U1U1T2ljXy16TmdJbXlGaEoyQlpSR2lPRm5lc2NYQWFaTWhMQzhmQ2pjTlNRdFdJLVRqR3R1aWFXM1k0cDd2SzNXcjEyWXhWeEw1Wm5FTnlMZzJRVWhBV2JNTDRB?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-18T03:21:18+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
