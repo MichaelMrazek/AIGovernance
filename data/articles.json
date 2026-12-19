@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T17:43:46.341870+00:00",
+  "updatedAt": "2026-12-19T17:08:16.672842+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "4a6d9c4e230448c6",
+      "title": "Rethinking Device Regulation for the AI Era: Key Takeaways from the FDA–MDIC Regulatory Science Public Meeting",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTEYyN2pMdkRaVVpqVlVqZklRdDVjT19RM1NMaERLLXdyeHRvTC1NNjRsVXcyTmlzQ3VlcnNLdktjSThDLUxLeFpRbXkxVERvSXBRREhuRENoVl9EMjlkR2RWS05vb0lmSU1JTVQyT2sxc0JlbWN4akVHeE1keGxoV3lsNHVqR3oyTVVfNzFFcTk3Z2EzVEhxdlo3Um94MUtkcHkzaFo5cTdYeEdBYTdGY0F0QjQwalhtTURaMU5vQmZPREZBTlA2UUZGOU42S2h3S3hRcUtB?oc=5",
+      "source": "Food and Drug Law Institute (FDLI)",
+      "publishedAt": "2026-12-18T20:17:16+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Food and Drug Law Institute (FDLI) on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "f0f928ba4f8cbe6a",
+      "title": "Healthcare AI tools must put patient privacy first",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTJsUF9YOEg3U0ZxVVRvaHVfODFKTDQxNEthaUhLX1o0aG1weTJQWHZ2VE9HNENzU0dyUEVzdUVtYmp1a3Q1RnZzT1VOMkJUaVJiOWZ0b29PQjRFRmNCNXBSTmJtcnBRVkxzaVZaM0hhZkpOUXpfbmcwZi0wVGhnSU1yNjBDdjJjS3JIZTQ5OV92aFlQVXpSUHVvbVVNQi02?oc=5",
+      "source": "Healthcare Finance News",
+      "publishedAt": "2026-12-18T18:51:38+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Healthcare Finance News on privacy & data in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "404504cbf2bcee16",
       "title": "An Open Letter to Acting Commissioner Brenner: AI Is Already Reshaping Clinical Research, and Standards Are Missing",
@@ -147,6 +165,15 @@
       "description": "Reporting from Asian Hospital & Healthcare Management on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "18a4838e8d5e4a4a",
+      "title": "Beyond HIPAA: Patient Privacy and Racial Equity in the Age of Artificial Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd1B5bFNYb0daWWtCaklRandQMktUanh2VFZLa05Ddm11ODhCVGFoNkJxc01iWkZJQ1B2WDdGVW9nSzdxVFE0YnFxSW10MDQyQWhXcjhaeEh0cWNDdHlpRzZqR09FLXFJVjBhNll0XzJXZjNPeFlJY1Z2TVhVNnczRS1EWmJzQUdtNFktc1BZRVA3X2pVRVpRbHRkUnpnWTJ2THFNSURuSEhEYnlqSlJsbC1GYWNINTNueUVaZFJaNW5SZnF5?oc=5",
+      "source": "Columbia Black Pre-Law Society",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Columbia Black Pre-Law Society on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "af26607be8a7f50f",
       "title": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcy02cHRqaWViY293aml2d3BlQnQyTG9BV0MtX2c0X1o2R0ZfbWN1T0dlTU9FMnJWbTZfYUlvUkpENndYdzRsV1ZveW1oTTJSWHdNQ3RHUjFmVWVOLU1vOFdGUmtMeUk3UjFqTVQtdVh0VTFYWUowZVZtNGFIbkhaWTdxUXFNSG51bVNhSk5NVldmOGVDR2JqNGxFZUFaeXdyUlVPQW00RENxbVdpYjFxcU5vek9xa0hQQ2c?oc=5",
@@ -154,6 +181,15 @@
       "publishedAt": "2026-12-11T02:08:02+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Bipartisan Policy Center on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "33351ab8f2767406",
+      "title": "Role of Artificial Intelligence in Dental Patient Education and Its Influence on Trust, Accuracy, and Misinformation",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORVZwYUZKMTdQaUQ5VFZnaWFNN3VQY2Zuc000Z0dGUVNQem9ZelJPMmZxaEd3NVBvakN5S2R2UzlJelE1cExrVV9kWUUxWVJELURwdGJIQ0UwX2R2Y3FXT1RXX2RiQ2N5QVVGdVJyU0ZOREdiamZEdmIxUENBdHByQmhyWk9kRk91bjZiZDlqbkZyZjV4MkRlYnVpOUt0bVlTS1Q2TDNPd0VYeW1TTGlXUXhBVWtqd0JCYkdFeS15YmtVaE5yLS1GNmxJRTY5YkVFXzVDQURJYjRDUG9CX0x2MDVOX044aTJG?oc=5",
+      "source": "Cureus",
+      "publishedAt": "2026-12-10T16:26:27+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Cureus on health equity in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "74359e0af2a7537a",
@@ -172,15 +208,6 @@
       "publishedAt": "2026-12-10T14:33:50+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "26ac920fc03a0db9",
-      "title": "Role of Artificial Intelligence in Dental Patient Education and Its Influence on Trust, Accuracy, and Misinformation",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTllWeXE1QU1VUVhZOHM3WXpyUnBIN2ZxNmpncXQ0cG4ycW9FMC1pcWk2S2lXRTlKSFRDTkVtc09xV0owbHRxbzl0MG9KVG4yUFdSUm1Id3BTcUtOVnVoeHZfb1pJWGxMNzFuWVV0a2VFTFJwMjZfUHRLUDdDdjFwaWNYR2xRSEpzQU1CNEhVdzEtd2dvamhiY3MxMFZLQUR3blJHZ0JTX1hZaUNMNDRWaUxWcGNVMk1kSUdsX3lBVHkya2ZZOE00V0ZsamFOZVNCT1BxZDlTdG1wZEZWbi12b0tuMmtTS0RESnpRa1dJRGlyazl0dndxaEhUZjRIdndzR3c?oc=5",
-      "source": "Cureus",
-      "publishedAt": "2026-12-10T11:36:32+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Cureus on health equity in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "8c9bb5b2bc0226f6",
@@ -568,15 +595,6 @@
       "publishedAt": "2026-11-20T15:48:33+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Pan American Health Organization (PAHO) on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "43adabe51dae2cb0",
-      "title": "Utah lets AI renew—and in one pilot write—prescriptions, but federal FDA oversight remains unanswered",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmVqbVBvLWlqdElzY1BPNG9LUHhxSU9Ub01BeDRibzRadmZDN2huYTh0eGd1RURZVjhxYktIOEUtek02UGRaSEdoRFhpY1hkV3dUOVZxbFdGcVRhSUxkbkRPbU1QT0FlTk9MWHFGU0VSdC1MYVQyVW5jSnlnd2RjXzlyUUNZQzlU?oc=5",
-      "source": "Medical Daily",
-      "publishedAt": "2026-11-19T05:54:44+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Medical Daily on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
