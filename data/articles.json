@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:08:16.672842+00:00",
+  "updatedAt": "2026-12-20T17:21:25.101022+00:00",
   "demo": false,
   "articles": [
     {
@@ -100,6 +100,15 @@
       "publishedAt": "2026-12-16T09:32:08+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "169688a46df4c822",
+      "title": "Artificial Intelligence in Regulatory Assessment of Medical Devices and Drug Products: Opportunities and Concerns",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLTFEOU45aF9vOUtRQ0ZQUVFUUk1lY2U4ZGxJRzk5R2M3eW0tNFN6LUpteTJwdlRDVHk2VEZYX3Z2cTBTQUhfRTdwUmczRXlDT0dReFAyOGJXTXhFYWFad3BUdjIyWFRGNGRReU82dXJZVDNacWFTQ1JWZW53eDcwZW1CSm1mUG9wQ1gwdWdwUlN1THpUNzY1LVZGc0lXa0w4eTdYR29fbk1INDZzckNOOUVfcWxoMDQxSzJhRUs3TkxQaUhkT1NQM0plNGxhcUU3X2IzZGtRdGNOQ1JuTHZveXJYZlh1dw?oc=5",
+      "source": "Cureus",
+      "publishedAt": "2026-12-13T08:00:00+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from Cureus on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "5b88e9e38cb20db0",
@@ -226,15 +235,6 @@
       "publishedAt": "2026-12-09T19:46:50+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "169688a46df4c822",
-      "title": "Artificial Intelligence in Regulatory Assessment of Medical Devices and Drug Products: Opportunities and Concerns",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLTFEOU45aF9vOUtRQ0ZQUVFUUk1lY2U4ZGxJRzk5R2M3eW0tNFN6LUpteTJwdlRDVHk2VEZYX3Z2cTBTQUhfRTdwUmczRXlDT0dReFAyOGJXTXhFYWFad3BUdjIyWFRGNGRReU82dXJZVDNacWFTQ1JWZW53eDcwZW1CSm1mUG9wQ1gwdWdwUlN1THpUNzY1LVZGc0lXa0w4eTdYR29fbk1INDZzckNOOUVfcWxoMDQxSzJhRUs3TkxQaUhkT1NQM0plNGxhcUU3X2IzZGtRdGNOQ1JuTHZveXJYZlh1dw?oc=5",
-      "source": "Cureus",
-      "publishedAt": "2026-12-09T14:21:45+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Cureus on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "1723d0f4fea955d5",
@@ -586,15 +586,6 @@
       "publishedAt": "2026-11-20T17:35:18+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from American Bar Association on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "e9708c2647928f72",
-      "title": "Artificial Intelligence for Health: New PAHO Publication Examines the Opportunities and Risks of Reinforcement Learning",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUY5el9qNmZQa1hEV3hYcFdwQmdUcUNLVkpGMHd2QXlFTVRQUVJRS28tM0JxbVAzTHR2b2E1elUwRkh0UlZXbEZIVFoxMmpXZF9nX2VGS0dOOXFOMTg1TURLMHpwSmwxVkRhY3pDUDZUcE5ydXZqbk1lNEZybVVPWVdNZnBmcVBMVE9FbzVCbHFkdFN0N2Y1eXhoeWVCTDBGaXNxTnhnUG5jbXhnTmkzUy1oNjJZWGl0THc?oc=5",
-      "source": "Pan American Health Organization (PAHO)",
-      "publishedAt": "2026-11-20T15:48:33+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Pan American Health Organization (PAHO) on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
