@@ -1,15 +1,51 @@
 {
-  "updatedAt": "2026-12-20T17:21:25.101022+00:00",
+  "updatedAt": "2026-12-21T21:05:52.795856+00:00",
   "demo": false,
   "articles": [
     {
-      "id": "4a6d9c4e230448c6",
-      "title": "Rethinking Device Regulation for the AI Era: Key Takeaways from the FDA–MDIC Regulatory Science Public Meeting",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTEYyN2pMdkRaVVpqVlVqZklRdDVjT19RM1NMaERLLXdyeHRvTC1NNjRsVXcyTmlzQ3VlcnNLdktjSThDLUxLeFpRbXkxVERvSXBRREhuRENoVl9EMjlkR2RWS05vb0lmSU1JTVQyT2sxc0JlbWN4akVHeE1keGxoV3lsNHVqR3oyTVVfNzFFcTk3Z2EzVEhxdlo3Um94MUtkcHkzaFo5cTdYeEdBYTdGY0F0QjQwalhtTURaMU5vQmZPREZBTlA2UUZGOU42S2h3S3hRcUtB?oc=5",
-      "source": "Food and Drug Law Institute (FDLI)",
-      "publishedAt": "2026-12-18T20:17:16+00:00",
+      "id": "6069469907b0c579",
+      "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNmlodmo2eWJnT1E2emFobHlPZWNFWE1NaGVuOEphaEE5eWIwWkdYVDhFZjE2aEZaRVhZckI3QjFrN1Z5Z2kyanJMUFZaMU1uWWt1ZzhMZVBCdlh3bF9jYzBjUWRVQUl5OFNCTkQ4aXFVa1JEUzBVTS1JbzFsRVRlN0o4S2ZhMHotdWZsUjVNN19sVHdrX1lkQWdVVGVwWk1sWDA2Zldjb05GVDVhNkdQamV6V1Z5X3prXzRnU1BNalJfeWFwcVJ5UlpEYndkemp3MUJRWml3c0JiREZ5S0NDa09YMFE?oc=5",
+      "source": "Families USA",
+      "publishedAt": "2026-12-21T16:09:51+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Families USA on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "884b552b288df34c",
+      "title": "Rethinking Device Regulation For The AI Era: Key Takeaways From The FDA–MDIC Regulatory Science Public Meeting",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNSEowUy1iY0hUWGJhdHV6RFNsOTgwNG84RzEyalJzZ0VwZWZTellhdnVJRjdJVzg1UUVPM29oUGtjZG1sNUV1VTY0YjY2dV9CbGtuZHN4QTdDYUVpV0hxTlFfTWRPREJKdzZ6aldnMFNGS3pXeHBvb2FiNm1yYTE5MWk4dnpqRFRweEFmMnVCOGgyOUhqYmJzblphaHpDaUdfVElkeGJTSUhDWmtCRmxvdzlqWk5nbEgtM1ZqQjItS2J0d1kxUVFMQXN6dkNrZlMwWVdrZjRNWmxERTFMX2RFQ0UzM3hPVGo0MnNuMFEtd1g2R2s5TnoxUzVwRlc2djJnV1hmOUVuZlZTWVFjcXNBY21GNHRPVlNiUGNUbHdYanFJTkk?oc=5",
+      "source": "Legal 500",
+      "publishedAt": "2026-12-21T08:23:37+00:00",
       "topic": "Policy & oversight",
-      "description": "Reporting from Food and Drug Law Institute (FDLI) on policy & oversight in health AI. Follow the source link for the full story and context."
+      "description": "Reporting from Legal 500 on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "442286ab1a7f443f",
+      "title": "Regulating Artificial Intelligence In Canadian Healthcare: The Case For A Sector-specific Approach",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRFZJeFlJaGxwRmtMWVNiLW5mYkJQMVF4NUVFSGMzTk1VTVJuVFJOWEdTa25idUI3akt6c2MxMHVEVDRhRWFEaktMYVlrYTlaRU1CWEV0cUhlNTFrSjFKU2FMVlVTLWUxVWFGZVpERkhSbmhlOXFzODRUdlRta1h6amdTLXZ5VWpRb05yOE4tVUkxVUNET0s2Ym15eFNndG5DVVBQTlJrNDF1ODJwMm83LUwxMl9iNFlOWVVNenNPUzAtNzRNcTd6ODVXLWF6dFdiTEkyZ2RpWHk1aThCaXYyTG02QzNpVEt2RTNxRUZ0RzhfdDBoYlNkQmNWM2pJb0hwdkJrQ0NrU21VZw?oc=5",
+      "source": "Legal 500",
+      "publishedAt": "2026-12-21T08:12:11+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Legal 500 on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "a19eae45c30aa03d",
+      "title": "Reimagining Omnichannel Medical Affairs: Artificial Intelligence, Governance, and Selected US and EU Regulatory Perspectives",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTGx3Qk1UUVB3US1rcXdjZGNQS1V6QTNTVVUzYmpPVmtOVEoxdU5mQVc2ZlkzLUtoQ2VFMnhzS2pyVmFHaktxdi1kdHFfWkU5YzY5US11X1UwcEdaMWtncVZzY1Z5Q29CYklEMUxXajE4UEFyXzM4RzNsekRYZnRfeDdHTl9YY1ZtU0JiaEFGWG05bUoyalEwV2lkcUViaGpQZktBQ2FmclJpY0tlLTZwUTd5T0lXTnVmZ2pET1ZKSFVkTElSdy11d2xfbkpyaXhWN3piSnNtakg5eG5XX05JeWcwWTRRVE5Ia0tZeE5oVjZaR09Fa2dROUU5Q0NaVndCQkhwc1BUdVY2dHc?oc=5",
+      "source": "Cureus",
+      "publishedAt": "2026-12-21T08:01:32+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Cureus on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "4f3771b3317c6cb3",
+      "title": "Legal eagles forecast 5 ‘likely’ developments in healthcare AI regulation, legislation in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWJuN05GNVhCWjh4TmNPMWZaQnJqTnZseS14UlBTdFNyN1ktbU5hdDlUNGstU1lvSnlMdDVoRHlHYmludXhmUU1FRVBjVjc1cHkzd3RVaGp1YW1ScWs2SE50a1lMWmZoT1c5SmtnTUh3c1MtUmJsSm0yVURlQlY5c3Naa3JvS3J4ZzRGX3RaVFA0ZDJoWlRkaEViSXdaaW9hakxleHFUODY?oc=5",
+      "source": "HealthExec",
+      "publishedAt": "2026-12-20T23:07:04+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from HealthExec on health equity in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "f0f928ba4f8cbe6a",
@@ -19,6 +55,15 @@
       "publishedAt": "2026-12-18T18:51:38+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from Healthcare Finance News on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "6d635e21e796f9a1",
+      "title": "AI governance and reimbursement will be major health policy issues in 2027",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdm1XV1BmaDUxNnk5MGhtZjl4MXlPOWJzLWJtTUVHeUMtZVdJcjBkd2NIWXJtSWJmV2VJSm5zWkZSRXR1ZDUzQk5EQUoyZHM3czVXMHk3VlV2UzZLRWQwdVlrVHh1cDNpYlVIQXZRd1dEcEdMcHVyWHA3V2VZV2NSZEZZRllJbmtfdFZ1eVhEcXlBSlBLTEhyWk5odWlMRlNwcWdTWDVZWUxMWDMwbExzOUFIeXZ1VUkzNUhrUGxiZHB5VHJSdmRNdTNPUU00S3I5dkZnbERQRE43eGJSZjJEdEhETEdxYzEzbGQw?oc=5",
+      "source": "Radiology Business",
+      "publishedAt": "2026-12-18T18:00:41+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Radiology Business on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "404504cbf2bcee16",
@@ -97,7 +142,7 @@
       "title": "How Epic is helping draft legislation in its home state to oversee health AI pilots",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU196alNZTGMzRHVXUVlNZkdNblZXQ1pPeURDUENYQlJOVWlYVWxLd2R2dEZ3U2oxWXVZaFhLZm5HWDRuRnV1LUhmMkVObHFIaTdOYnlLV0kxNFZ5NE90eFpZUW5Ha3NQRU9wckpkZE1qWk90UmN0ejRpQ053Z2JLQzQtSmhTczRLaUlMWXVUZw?oc=5",
       "source": "STAT",
-      "publishedAt": "2026-12-16T09:32:08+00:00",
+      "publishedAt": "2026-12-16T09:32:26+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
     },
@@ -340,7 +385,7 @@
       "title": "What Does the FDA Validation Program Mean for BlinkLab (ASX:BB1) and AI-Powered Autism Diagnostics?",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZTlyZ3UzemhsWGZ5Y2pDOER4Nm1uRU11eHhSZkFtSktsS3hxMFp4N2N1WGVucGE1RXpqNFNVZ2xRNjJ1R0FOckVNcFktQ3NKZ3oxYTlDeHFscmNpeUh2VW9kZG1yR3ZVUVBWcERBZHlpSkF3MU9mb2ROa1JHMXhZZ0xleTlTTGpkQXdCV3N2VTBwdVdJZ3R0V053NmVTcXZjUEg4STQ1SmpsWVg2eHh2QmhBeDdMRFRaLVlueVlwc29PcTEzb1dxNndmU1R6Z29Tc09xNy1IOHNybGdUQlljVA?oc=5",
       "source": "Kalkine",
-      "publishedAt": "2026-12-02T04:22:00+00:00",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Kalkine on safety & standards in health AI. Follow the source link for the full story and context."
     },
@@ -550,42 +595,6 @@
       "publishedAt": "2026-11-23T09:00:22+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from Medical Marketing and Media on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "b0166b667a712049",
-      "title": "Study Evaluates AI Generated Leaflets for Anticoagulants Against FDA Patient Guides",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDBiT0V5UkpwR01pUl8zV0tfdk1IS1lodXEycVZBQ2JReFRmNWc3TmszTmdNR2F5TkVkaDlTRVg0bXBZdFB4VHpWYkRpdi15T3Bpa0ZDb0lRRUZKMXNIdW5jWGZhN2g3VlRYeWtIcFVybFBvZ2xON2VoSXdrNlRRSEJVanlyYllQLVliSzRvN2t2dFBpOGwyTGhQbHN0c0tSRWRQWEN2VWl3VGxy?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-21T08:00:00+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "d9b5ccd877479ffa",
-      "title": "GAO Spotlight Flags Regulatory and Safety Gaps in Mental Health AI Chatbots",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3ZrcFJRTkdVU1Nodm50VzFpZjNJbERPN2RZS0lJeVBmTXJzWlVORnE3ZlZic2dQUnBOMUZLZlZHZF9LVmRMV2xhVTlnTGNSNm9aUU9US3pJS3FFa0IxMVk0cGFNTkhPN3Bsb0UwTWx3cDhObEduNW5RNnI2SGZYRUR6d1JidjNpME13cA?oc=5",
-      "source": "CASRAI",
-      "publishedAt": "2026-11-21T01:03:45+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from CASRAI on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "8215e8209ae94900",
-      "title": "Artificial Intelligence Accurately Forecasts Anaesthetic Complications Despite Gaps in Clinical Validation",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSHNPdExCVk0tLWNORU5NQVlYcy0teEVVRkxKaTZVbWtNMXdJSldJV01mZTkyTTZfbG1IOGxUd2h0ekJfVjR5X19uUi1EYnBWcXFDWDRqcklCMTZzUFFqWHhxMG1scmtRd0JqMHJsb29lZ0pkOTRrMjZMNDRfVDdWXzdDQnkzUzczNXkwN2ctWHNMcFJsbTdrc0U2Y1RqMVZIa2ZySnk0NFUwc1p1ZHRVTzk0anZDRVd0STFNbGpaMmpFVTdKTmd2eEZQMA?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-20T23:11:08+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Bioengineer.org on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "f2f61683b1231798",
-      "title": "AI Ambient Listening Technology: Key Risks to Consider for Healthcare Providers",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVUNXQTAxc3pUVDg2cFpyc3lVYV92M3lYUWw3WEQ5X2V4QnVwS1BvZ2pZblU2MmpVNmV0azV4b0R4eW9CVHlZTDlTUV9pN3pZWHpLd0E3VmZuTEJWQlZvUWdBaTVwejlRaVF0cl9uWGJxOEl2Q0JKcTg1bVNhekdZZjdDaXc4REUwNXZxbnNfZW9wLUJISm5weXRhLTI2R203YjZv?oc=5",
-      "source": "American Bar Association",
-      "publishedAt": "2026-11-20T17:35:18+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from American Bar Association on privacy & data in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
