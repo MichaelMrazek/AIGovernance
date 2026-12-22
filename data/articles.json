@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:05:52.795856+00:00",
+  "updatedAt": "2026-12-22T19:22:49.910945+00:00",
   "demo": false,
   "articles": [
     {
@@ -88,7 +88,7 @@
       "title": "STAT Health Tech: Epic's lobbying over AI laws in it's home state",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa0FYZWdaVkNXbVhTNkw1ZkNvSE1wLTFEZVl2X2V0SFhGMVBqV3RTV3FlYVlITU85MUVhVGlWMFpKa08zLVBYQlFCUG85UkdUMTdVcUd4Ri1ZVGI3anJPeE5JeDlVZC1jd3h6OWo1QUlkVkJvLW5ZcHExTFQ2Zzgtb19n?oc=5",
       "source": "STAT",
-      "publishedAt": "2026-12-17T14:02:23+00:00",
+      "publishedAt": "2026-12-17T14:02:38+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
     },
@@ -100,6 +100,15 @@
       "publishedAt": "2026-12-17T04:39:03+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Legal 500 on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "27628ff624c83b7c",
+      "title": "CTA Publishes New Standard For Healthcare AI",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3JPdUNJZnFNLV90c3VIcV9OVlFIeXAyWUNIbHNZMzB6VnJqTmhRWDMyWVZ0NFQzZEE0ZTc1dDRvWkFNcVd6Z2pDNHdqVGJqREdVY01ZZEEtb1pnM2NBcGpJZ21ySlJMdWZGdkFMY1gxU2RFTjQ5VTNWTl9LYXltcmxzb1F3Snc4bWRGa1lScFZndFhpbnF6YUNpNXFhZC1FMVRGeF94MjB2bmZ1NnhCdFlSLTdHSTQtNXBpMFB0Q3VER2UzY3ZPaVotaXQ?oc=5",
+      "source": "Legal 500",
+      "publishedAt": "2026-12-16T21:01:20+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from Legal 500 on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "771da8a55968fce8",
@@ -114,10 +123,10 @@
       "id": "667cbb60837433bd",
       "title": "Rep. Greg Landsman Plans AI Bill With FDA-Like Regulator",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HQ3VmOUtMQU9ZMUI4Rkxham9DUWkwc25qMHhIRWpXd2FGa0pTYjYtcUpVTTluTGNjYTgxQWtrS09pdVpkWlRNVjVvZFdzQUlab1lFazdIUjBtSGs?oc=5",
-      "source": "TOKENPOST",
+      "source": "tokenpost.com",
       "publishedAt": "2026-12-16T12:58:37+00:00",
       "topic": "Policy & oversight",
-      "description": "Reporting from TOKENPOST on policy & oversight in health AI. Follow the source link for the full story and context."
+      "description": "Reporting from tokenpost.com on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "d57f2ae4068d3cbd",
@@ -372,15 +381,6 @@
       "description": "Reporting from Brookings on health equity in health AI. Follow the source link for the full story and context."
     },
     {
-      "id": "0956a8a983c505e6",
-      "title": "From patient voice to patient influence: the MHRA’s next test in regulating AI (InHealth Associates, 2 December 2026)",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPMTJaUG5oYU1hc1Q0STJlc2lwclhtdDN1U0xjVnQ2RGhPdHN5VE9HanBjVzRuZGthM3RIYjViODZPYW16RllNSER1WXNuOElPTVFTbGFVQ3YtOUFWbTJaTFFNXy1Nc2tIcW9NY3B0ekJxNEd1Q2RoWVo1dHlIQ0FSenJBbElVOFFnYjQ3NlJfOG5GNXZZODFDZ3V0SGVTZlRKTTVPdmJrUzNXZWFnM0w3UVFlM1pJY0hvZXpMMDZWaFVDakZ5Umwyek1LWWxZd19tZkFhellHWFBmczBwdUhYVlRHQmxERmNBU0FTUFFQQVFSeVF2Z2M3TEVQUmRvVHVlbVZwV2lFUEZDZWhUY0YzeHQ1U3VnQlZINkJfSXlWV1RUamFSTXBUU2g3X2M5U3FuRm1mZGowMEtzTlNBUUd4WA?oc=5",
-      "source": "Patient Safety Learning - the hub",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Patient Safety Learning - the hub on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
       "id": "0b3f5dbe8347cf49",
       "title": "What Does the FDA Validation Program Mean for BlinkLab (ASX:BB1) and AI-Powered Autism Diagnostics?",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZTlyZ3UzemhsWGZ5Y2pDOER4Nm1uRU11eHhSZkFtSktsS3hxMFp4N2N1WGVucGE1RXpqNFNVZ2xRNjJ1R0FOckVNcFktQ3NKZ3oxYTlDeHFscmNpeUh2VW9kZG1yR3ZVUVBWcERBZHlpSkF3MU9mb2ROa1JHMXhZZ0xleTlTTGpkQXdCV3N2VTBwdVdJZ3R0V053NmVTcXZjUEg4STQ1SmpsWVg2eHh2QmhBeDdMRFRaLVlueVlwc29PcTEzb1dxNndmU1R6Z29Tc09xNy1IOHNybGdUQlljVA?oc=5",
@@ -388,6 +388,15 @@
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Kalkine on safety & standards in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "0956a8a983c505e6",
+      "title": "From patient voice to patient influence: the MHRA’s next test in regulating AI (InHealth Associates, 2 December 2026)",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPMTJaUG5oYU1hc1Q0STJlc2lwclhtdDN1U0xjVnQ2RGhPdHN5VE9HanBjVzRuZGthM3RIYjViODZPYW16RllNSER1WXNuOElPTVFTbGFVQ3YtOUFWbTJaTFFNXy1Nc2tIcW9NY3B0ekJxNEd1Q2RoWVo1dHlIQ0FSenJBbElVOFFnYjQ3NlJfOG5GNXZZODFDZ3V0SGVTZlRKTTVPdmJrUzNXZWFnM0w3UVFlM1pJY0hvZXpMMDZWaFVDakZ5Umwyek1LWWxZd19tZkFhellHWFBmczBwdUhYVlRHQmxERmNBU0FTUFFQQVFSeVF2Z2M3TEVQUmRvVHVlbVZwV2lFUEZDZWhUY0YzeHQ1U3VnQlZINkJfSXlWV1RUamFSTXBUU2g3X2M5U3FuRm1mZGowMEtzTlNBUUd4WA?oc=5",
+      "source": "Patient Safety Learning - the hub",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from Patient Safety Learning - the hub on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "13ab74a50931f68d",
