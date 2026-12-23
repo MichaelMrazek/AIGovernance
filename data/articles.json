@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:22:49.910945+00:00",
+  "updatedAt": "2026-12-23T19:01:59.371432+00:00",
   "demo": false,
   "articles": [
     {
@@ -116,8 +116,8 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VQjdHdnNDUG52U0RaQ29SWVpxa0dvZTJwa3JQUWZCTDZUalpFQkJMSElVLUg1T3gxQ1R3Ul9XZ0JQLUpScDlMZ2RvczlWVk1uUWd5Umh3NXRiUlFQUGppbFhzdlcwMlFlU0gycUdEZ0RqV0dBYm1r?oc=5",
       "source": "Crypto Briefing",
       "publishedAt": "2026-12-16T13:07:16+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Crypto Briefing on policy & oversight in health AI. Follow the source link for the full story and context."
+      "topic": "Safety & standards",
+      "description": "Reporting from Crypto Briefing on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "667cbb60837433bd",
@@ -179,8 +179,8 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRi1FbEV1Y0pZUFdndlFpejhjajlHTzVzLUJKempia3pHLUFFTHJuNGhXaTFUZWhBaTFOMUJMU2hFOGtEcUMzdEFUVFZ1OEdzS2daZVZkRHhWbWRrWHhn?oc=5",
       "source": "Nature",
       "publishedAt": "2026-12-13T01:46:42+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Nature on policy & oversight in health AI. Follow the source link for the full story and context."
+      "topic": "Privacy & data",
+      "description": "Reporting from Nature on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "26b45317d287a071",
@@ -381,15 +381,6 @@
       "description": "Reporting from Brookings on health equity in health AI. Follow the source link for the full story and context."
     },
     {
-      "id": "0b3f5dbe8347cf49",
-      "title": "What Does the FDA Validation Program Mean for BlinkLab (ASX:BB1) and AI-Powered Autism Diagnostics?",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZTlyZ3UzemhsWGZ5Y2pDOER4Nm1uRU11eHhSZkFtSktsS3hxMFp4N2N1WGVucGE1RXpqNFNVZ2xRNjJ1R0FOckVNcFktQ3NKZ3oxYTlDeHFscmNpeUh2VW9kZG1yR3ZVUVBWcERBZHlpSkF3MU9mb2ROa1JHMXhZZ0xleTlTTGpkQXdCV3N2VTBwdVdJZ3R0V053NmVTcXZjUEg4STQ1SmpsWVg2eHh2QmhBeDdMRFRaLVlueVlwc29PcTEzb1dxNndmU1R6Z29Tc09xNy1IOHNybGdUQlljVA?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Kalkine on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
       "id": "0956a8a983c505e6",
       "title": "From patient voice to patient influence: the MHRA’s next test in regulating AI (InHealth Associates, 2 December 2026)",
       "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPMTJaUG5oYU1hc1Q0STJlc2lwclhtdDN1U0xjVnQ2RGhPdHN5VE9HanBjVzRuZGthM3RIYjViODZPYW16RllNSER1WXNuOElPTVFTbGFVQ3YtOUFWbTJaTFFNXy1Nc2tIcW9NY3B0ekJxNEd1Q2RoWVo1dHlIQ0FSenJBbElVOFFnYjQ3NlJfOG5GNXZZODFDZ3V0SGVTZlRKTTVPdmJrUzNXZWFnM0w3UVFlM1pJY0hvZXpMMDZWaFVDakZ5Umwyek1LWWxZd19tZkFhellHWFBmczBwdUhYVlRHQmxERmNBU0FTUFFQQVFSeVF2Z2M3TEVQUmRvVHVlbVZwV2lFUEZDZWhUY0YzeHQ1U3VnQlZINkJfSXlWV1RUamFSTXBUU2g3X2M5U3FuRm1mZGowMEtzTlNBUUd4WA?oc=5",
@@ -397,6 +388,15 @@
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Patient Safety Learning - the hub on safety & standards in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "0b3f5dbe8347cf49",
+      "title": "What Does the FDA Validation Program Mean for BlinkLab (ASX:BB1) and AI-Powered Autism Diagnostics?",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZTlyZ3UzemhsWGZ5Y2pDOER4Nm1uRU11eHhSZkFtSktsS3hxMFp4N2N1WGVucGE1RXpqNFNVZ2xRNjJ1R0FOckVNcFktQ3NKZ3oxYTlDeHFscmNpeUh2VW9kZG1yR3ZVUVBWcERBZHlpSkF3MU9mb2ROa1JHMXhZZ0xleTlTTGpkQXdCV3N2VTBwdVdJZ3R0V053NmVTcXZjUEg4STQ1SmpsWVg2eHh2QmhBeDdMRFRaLVlueVlwc29PcTEzb1dxNndmU1R6Z29Tc09xNy1IOHNybGdUQlljVA?oc=5",
+      "source": "Kalkine",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from Kalkine on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "13ab74a50931f68d",
@@ -451,6 +451,15 @@
       "publishedAt": "2026-11-30T11:00:00+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from SC Media on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "6378c7023132f297",
+      "title": "Healthcare AI Governance Market Size, Share & Growth [2034]",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTVZueG5IMVY4NWtOaVhjeENSaGZHbkRuS1pZdllVSlhXM2lfZFZSd3hvN3FVVVBfOUFhaXdsOGExNTFoSkE5VWw1ZU9BLU1NWjBzbWd2WlpGY255ZjNqTHEwdE9nVkk5a2FDMklZcGpybmVtbXRvbzU0RUJxNDYyR2ZndU4?oc=5",
+      "source": "Fortune Business Insights",
+      "publishedAt": "2026-11-30T08:00:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Fortune Business Insights on health equity in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "5a9985b3876d32ce",
@@ -595,16 +604,7 @@
       "publishedAt": "2026-11-23T22:16:43+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Bioengineer.org on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "f9d3fba625652d58",
-      "title": "Healthcare Huddle: AI’s trust deficit",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sTHh5Y3QxRzRUNEVvLXlzVXJtVHVvVUp5MllPdjYwQkNBRVFxcnp6TDFHWHFQemdkSTJfNWFwNlFBRUc5SjdIdVA2dTJGNXZlQU4xNjc3OE51cHl0MXhiQnN2VU9Rd19kLS1KY2pOZzNVQWdvUEJDZ2VvWV8?oc=5",
-      "source": "Medical Marketing and Media",
-      "publishedAt": "2026-11-23T09:00:22+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Medical Marketing and Media on privacy & data in health AI. Follow the source link for the full story and context."
     }
   ],
-  "warning": null
+  "warning": "Some sources could not be refreshed; previously collected stories are retained."
 }
