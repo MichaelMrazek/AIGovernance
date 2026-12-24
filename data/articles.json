@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-23T19:01:59.371432+00:00",
+  "updatedAt": "2026-12-24T18:48:04.518460+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "84c33e16623fac17",
+      "title": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide Manufacturers Following New FDA Compounding Policy",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdnZQTGh3SDR2Y3g2TnhldG9CZUxObktPUjlhMDBscGs5XzhPRnA5NFVkMk95SnpXUk9Ucm1mZk9Xc2FLMkx4bGdWbnVONGpGaGhtT3F3YlpHcHliVkpxNEpCLXNxZTgwMkQ3S0x5OWNIc0ktRFBpVXZncjNmTEh1Q1JlZDhZV0VrREEwS2FuSm9yVTR4ZXgxUnkxYnN6VUE3SThRYlg2TVpuSVRMbnVaeXJNNU5UM1EwbkVMQXFUb3ktQ1QyS2J0UXRvQXlENDhQRkpSbGlFT2hWdE9wdVdZa1JYTjhtWmJhWXdyY0dCUUpJa3RPSWhOcHBjYkprME9kd3dIWA?oc=5",
+      "source": "The Columbus Dispatch",
+      "publishedAt": "2026-12-23T13:48:02+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from The Columbus Dispatch on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "6069469907b0c579",
       "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
@@ -179,8 +188,8 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwRi1FbEV1Y0pZUFdndlFpejhjajlHTzVzLUJKempia3pHLUFFTHJuNGhXaTFUZWhBaTFOMUJMU2hFOGtEcUMzdEFUVFZ1OEdzS2daZVZkRHhWbWRrWHhn?oc=5",
       "source": "Nature",
       "publishedAt": "2026-12-13T01:46:42+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Nature on privacy & data in health AI. Follow the source link for the full story and context."
+      "topic": "Policy & oversight",
+      "description": "Reporting from Nature on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "26b45317d287a071",
@@ -577,34 +586,7 @@
       "publishedAt": "2026-11-24T23:55:33+00:00",
       "topic": "Health equity",
       "description": "Reporting from Oncodaily on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "114e849e19842514",
-      "title": "Smarter healthcare, unequal outcomes? The risks of AI in southern Africa",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnhCMWFhbV82bGNBS2lrclRnQmRRUnBXZXVvNml1TFBOSF9jZDR0QTRIdWYyQjh5VExuMENUN29BSDNCbDh5QXN1dGFfRjVhZDFjeW5MZGtWR2xjd3VTNXVFRHRkMVByTDVUZ2VZOWNUMXdHWFM3MGlLOFhGN3FJMjAwNzl4MFdUanhYN1BWOWJrQkJ6aFE?oc=5",
-      "source": "iAfrica.com",
-      "publishedAt": "2026-11-24T08:00:00+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from iAfrica.com on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "2b5eb0f18e4ac7a8",
-      "title": "Beyond the algorithm: addressing accountability gaps in clinical artificial intelligence",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWFscElpOWg1bmtJcnlUM2dNbnFndnVPcGlwSzNXRFFiWHFIX0lDSkRMU2xEZTFFclg0SjJ1SGxMc05lR3Y2Z0Q5SEpJMDJYQXhCOXZwNHJEUGE1V2c5N1N6cklqWG1aYnZTcC1qSEZSZWtWcXhtZzc3dXNiUC1GSVlGRVJpbE1Nek1GQWJqMk9WUkJfcFpN?oc=5",
-      "source": "Frontiers",
-      "publishedAt": "2026-11-24T08:00:00+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Frontiers on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "7592ba4b6b8f5b06",
-      "title": "Patient-Facing AI Models Diverge in Accuracy and Safety for Anal Fissure Inquiries",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa255Sk01TWZGWWQwWVdMR2toME1IMVE5YU5IN05fTE1HQWh0WDRMMFVhYXNtc0JlM3UwNHpVQ3RkQ1UtaDJDRVhDdUpxV2xIUENJSThWV0JDMkhwcUE0RWlaU3NoQkJ6Y3VfVDB3bHhfbEdnaW14MTJndHM5ZnZkd3pRZjUwVTJRRXRIUEVSLUxTSTh6TzdrTUp2Z3dRNDJfZnI1a2d5d1lIQzg?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-23T22:16:43+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Bioengineer.org on safety & standards in health AI. Follow the source link for the full story and context."
     }
   ],
-  "warning": "Some sources could not be refreshed; previously collected stories are retained."
+  "warning": null
 }
