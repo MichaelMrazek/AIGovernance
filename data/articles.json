@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-24T18:48:04.518460+00:00",
+  "updatedAt": "2026-12-25T18:44:42.876034+00:00",
   "demo": false,
   "articles": [
     {
-      "id": "84c33e16623fac17",
+      "id": "0de1f30a4bc2851c",
       "title": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide Manufacturers Following New FDA Compounding Policy",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdnZQTGh3SDR2Y3g2TnhldG9CZUxObktPUjlhMDBscGs5XzhPRnA5NFVkMk95SnpXUk9Ucm1mZk9Xc2FLMkx4bGdWbnVONGpGaGhtT3F3YlpHcHliVkpxNEpCLXNxZTgwMkQ3S0x5OWNIc0ktRFBpVXZncjNmTEh1Q1JlZDhZV0VrREEwS2FuSm9yVTR4ZXgxUnkxYnN6VUE3SThRYlg2TVpuSVRMbnVaeXJNNU5UM1EwbkVMQXFUb3ktQ1QyS2J0UXRvQXlENDhQRkpSbGlFT2hWdE9wdVdZa1JYTjhtWmJhWXdyY0dCUUpJa3RPSWhOcHBjYkprME9kd3dIWA?oc=5",
-      "source": "The Columbus Dispatch",
-      "publishedAt": "2026-12-23T13:48:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdWpmamJDemhwcWZrMExMYUdjamQ2XzhSRmlieG5VQ21kTHd3bFpBak5pYjRHV2pWREdGT3JROV93S2Y0d29zMXZvYU9SODlORnAtQ3hmazVhd0hSckdTWnVGRHlORlozUWNoak5FcmJzTFdGUGxsdUhzNEVhY01RR2ItckZzQl9CN0pZUHFCSUpBckZvZXN3LV9semhsdGRZMFBveVJLcnlVQVBsUDZmcjVOTHM0TkJVdnUxbl82Y3JEbWxUTUVvX21hZm54bTZmbXRTV0ttUGRYVEdQczlsMEJCdVB3bFZLekJDYURrcy1OcTNhd2Vpbm9XX3FSLXNJS3ExcXMzbE5QLU5OdFE?oc=5",
+      "source": "The Courier-Journal",
+      "publishedAt": "2026-12-23T14:02:04+00:00",
       "topic": "Policy & oversight",
-      "description": "Reporting from The Columbus Dispatch on policy & oversight in health AI. Follow the source link for the full story and context."
+      "description": "Reporting from The Courier-Journal on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "6069469907b0c579",
@@ -532,60 +532,6 @@
       "publishedAt": "2026-11-25T19:18:23+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from Asian Hospital & Healthcare Management on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "498279bbf8cb799e",
-      "title": "FDA Clears DeepHealth AI Tool for Five-Year Breast Cancer Risk Prediction From 3D Mammograms",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFd1WFVMV3BReUI1WVdmdzdPN3RrTVVjekZ2aS1DSVNsNV9CT1NQdUFnT3hpNEZ5OGlvVDNmSjJzbnkxanZKVXNNYXd2b2RQdDJtTDNFd0Q2M0tCRGhfOG16YjJYTGhnZ05PdGFzNTZFZlBiT1B4bDlLNzlNQlFnQzhlbG9ZQy1tZFFxM0M3M2xSZUNxSE1jX1kwbw?oc=5",
-      "source": "CASRAI",
-      "publishedAt": "2026-11-25T18:27:32+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from CASRAI on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "dcffd710f426dcf5",
-      "title": "DeepHealth lands FDA clearance for AI that predicts five-year breast cancer risk",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zSncxQmFRU0pqOVR2Tl95dTFmd09wdFJtdFBfUzJ3OGVLRlpqc1hpcFBuQVBOOUJHSXRBaHpCanQ5MHZPYmRfLTFZZTRwXzc4?oc=5",
-      "source": "DOTmed",
-      "publishedAt": "2026-11-25T17:47:05+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from DOTmed on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "fbf2813b850c3cde",
-      "title": "AI-Generated Data Could Speed Up Medical Imaging Trials as Researchers Develop New Validation Tool",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZWJVRjJvbkE4WG44T3RMYWtPRGZHMXAyaWpDYnF0TFNfOWczdDJ1enkxaDV1R3llMDZkeVZVZTYyRVZDTmE5azhuN0gwRjJaSWlZalB5QUZ0cVNEN3drZDVZa2hfV3pmNkxPUnVKRklGM1RqVzhGaUtkR1N4VzdwN1ZPYXA2b0h2TzlZR2tEM2Q2ZEVGa1h4VTh4SDZuYW1TT3RFZDZZVmJqSm1UVzRQOU8yTVdUVTJKUjZJMWgyNG0zMjd1REhtWXVrWHFaQ3VWRVdocFp0Qng0MFEta2JjQnJ4ZkIxVmZkaTJR?oc=5",
-      "source": "Convergence Now",
-      "publishedAt": "2026-11-25T11:09:17+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Convergence Now on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "13b65bd24dbbd021",
-      "title": "FDA clears RadNet AI tool for predicting five-year breast cancer risk from routine mammograms",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXd5OUQ4dGl5VktfdTB3TWkycEZaTXVWd0cxQXk2V3RYbThRNEtWTnNiTS1MMk1mM1RLZWFqUnlaQVFqZkdJWW15aTJBdnJJcnpkcG9jWXFDc0ZpVzdHb3p0RTJQMHFnVW1GX2tpVk11SUdZb2lweVY1VUFqcGFnZWlPWndobW5JQ1p1Z1JZTHF1RmphdktYU1BtMkcwWFg0S0hleXNueWdJeDdydlkzcUUySlV5VTFZNU1wbmx6X1Z3d1l2Q09Qc0FmMjYwWjZhSEFTZVFSN0NndmtOdXc?oc=5",
-      "source": "Radiology Business",
-      "publishedAt": "2026-11-25T08:43:26+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Radiology Business on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "64aaf7976234e91b",
-      "title": "California Enacts New Safeguards For Clinical AI And Health Care Chatbot Privacy",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPam5tcGVXTUJxcTZBV21oa29LcGlITFZ2S1AwS2hNcXZ4WnpvQ2RDOURJYjEtTnItaDZPeTN6TmR2bnlWeG9kck1aTWZrWDBaLWlYeGNDeFRvbTFwdWxWeUNTX0JqU0FKWFdKYmFwTUlzTWRZZzV6dUlqZGhkcGRoR0NjRzZZRDd6dTN0RlhnZkVlVERrN1FVR2JxLW9SV0tJWUhYcGxOc3otTDlPbVBsT3NvZHM5T2hybjAyTXpXaHE0UHJOWUx3NTBRZVZCaGJaUkIxVlB0TkU5VmlpSHpQdmNCNXI5TXFQUE00MS1XcGF0UEpSbUZPai1FUks?oc=5",
-      "source": "Legal 500",
-      "publishedAt": "2026-11-25T08:23:46+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Legal 500 on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "b1be82caaafbcd32",
-      "title": "Tracey O’Brien: The Role of Responsible AI in Transforming Healthcare and Government",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXOWtSczVoUzJCdGNxa2FxQ3hLZ1FmYTE4ZGpmYml0YWpSbnVpNVV2S25wYURqQTB6N1N5Q3BlanJZSVMtYkR2SjdRRDZEd2pZMmF5TnBVOWJUZDRqTGxXcTZR?oc=5",
-      "source": "Oncodaily",
-      "publishedAt": "2026-11-24T23:55:33+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Oncodaily on health equity in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
