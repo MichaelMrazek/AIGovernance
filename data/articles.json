@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:44:42.876034+00:00",
+  "updatedAt": "2026-12-26T17:41:45.375406+00:00",
   "demo": false,
   "articles": [
     {
@@ -196,7 +196,7 @@
       "title": "Review of 92 Studies Finds Persistent Gaps in Medical AI Bias Research",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ2swTmJPLTduRFdsUGprbzlwS2ZTTDJqcEhpYzZGTkhXamxzbTA1R2RTQmtqOS02b21iN2ZPVHZobDBhQWtncnVScWliVTZ6WkwxWENHSGM5N2ViSk12aUhrWENfblZ6OHNPVW80TmJlRFBremRYRTdQd3NVSlNvMjNjd2g5Y09Ca1lfaGxvamgtSWZMRkp4MEdIYw?oc=5",
       "source": "Bioengineer.org",
-      "publishedAt": "2026-12-12T05:48:42+00:00",
+      "publishedAt": "2026-12-12T08:00:00+00:00",
       "topic": "Health equity",
       "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
     },
@@ -246,6 +246,15 @@
       "description": "Reporting from Columbia Black Pre-Law Society on health equity in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "0df3d78db49d623f",
+      "title": "Oura Closes Counsel Health Deal to Connect AI Guidance with Physicians",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX0p0dkF4SWx3dERHMzBXOGRubHpjWHdWMWFxWHVoZ191VzI2VWdFamxxSTQ5TGVEek41bmNVQWR3Z29kWk1zakJUcFA0cllZeW1sOFhSSGVTMEFQc3ZfZWxUOWlFbFMxWG56ZFZLQjVfa0NvazdndDdKMjRqeENUdmsxMUNsNlJXRVktaWVMb1FUaDNmcWUw?oc=5",
+      "source": "Unite.AI",
+      "publishedAt": "2026-12-11T08:00:00+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Unite.AI on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "af26607be8a7f50f",
       "title": "Modernizing FDA Oversight of Clinical AI: Recommendations for Congress and the FDA",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcy02cHRqaWViY293aml2d3BlQnQyTG9BV0MtX2c0X1o2R0ZfbWN1T0dlTU9FMnJWbTZfYUlvUkpENndYdzRsV1ZveW1oTTJSWHdNQ3RHUjFmVWVOLU1vOFdGUmtMeUk3UjFqTVQtdVh0VTFYWUowZVZtNGFIbkhaWTdxUXFNSG51bVNhSk5NVldmOGVDR2JqNGxFZUFaeXdyUlVPQW00RENxbVdpYjFxcU5vek9xa0hQQ2c?oc=5",
@@ -289,6 +298,15 @@
       "publishedAt": "2026-12-10T09:54:47+00:00",
       "topic": "Privacy & data",
       "description": "Reporting from Türkiye Today on privacy & data in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "86820d1d3c9c0789",
+      "title": "Tech Mahindra Brings Agentic AI to Medical Device Safety Monitoring",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcjlpXzk1RDl3UzRKcGF0dmFPaEdvTUYwZnVSX3pWTkZzZllxVkhrLXUzWUluWDBtNXUzQ0ZLWHh4ZzNGUXpNMnlhQXZRUmNOZ3BoNGs4WHpvcjItR2lMTzd2X3NkZHFjZFRDRzE2dG5qeW1BQnVmUEF3T3FZSzhRWFlaNGZSWWxzZzRLOGc3TWVGUW8?oc=5",
+      "source": "Unite.AI",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from Unite.AI on privacy & data in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "eda17daecbe37b82",
@@ -487,51 +505,6 @@
       "publishedAt": "2026-11-27T10:01:47+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "e2a938cdccac7d98",
-      "title": "Clinical Artificial Intelligence Faces Accountability Gaps Across Healthcare Lifecycles Study Reports",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNHhuOEVlOWNQUmpVRS05MVlJWTR5TmJzZWhOcGNqckZvbWVUQWVCT2s3Ri03a0pMZC02UGt2Ujh6eXc5c082YXB2NzhhVzRPdV9qbVMzUUtwY3ZMUHJ6TzEtTG1MakRjN3pwUDFYdnY5RWtYd2s1UWU2bEp6UmJYRlJybHFYeXVDV1pzS1hUajViT0k2a3p6QW1MSC1WenJNZ3hDcUF6YnpEQlB0VE1JdXFUMlB2UTFRZTBKTWFCaW43VGNz?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-26T11:05:58+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "02d73f1b6f113571",
-      "title": "Clinical Oversight Remains Essential as Artificial Intelligence Expands Across Global Travel Medicine",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTUV5eHIwM1JBVTBSOENGMXkwX3VxN3c1WG5aVnN4NExxRmgwaE4zY2xGQ0NtS191eU45MWxJRnZMSkN0TzZMZzRsZm9LbU1oZ1NQYTlTUHVqTVUxMVR3cVRnM05EOTM2TGJ4VHNfSjM5VE5EQTZCRHEzck8wUHdZZnZ6OEs5MFBONEpDUTctOGN0Z1RfTklSVzgzWFR0dXd0UkpWbVAyaW9JNjJ6Q2dXOXlCS1pUMkRIVnc3S3RCczJoZjk5?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-26T03:04:18+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Bioengineer.org on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "900d9cf1d69f3925",
-      "title": "Medical Artificial Intelligence Models Face a Persistent Validation Gap Across Public Health",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQclZtU0xWZEpia0x5MUNDQ3huZHFnS09jRkVSbU9UNjU2dEozbkQxblI5X2JDSG1LMWY0ZG1UOFZUWVg1WmhWV1daNGI3Y2dZa1hBaWhxVjE2WWRWVl9DM3NHTEtnN0tHcE90SVN0SG5TMWN4YVhwYTdqWmNtNllDLTg4VTFfSHlENndfRmd1aGdnVlk0Ti1JeExtUE1UTTRaSnFLTmowVG1HNWVnLVRhQ3JtdUcwRVVu?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-25T22:22:44+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Bioengineer.org on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "de65954a2dc2dbc9",
-      "title": "AI Healthcare Regulations in Vietnam: Key Rules | AsianHHM",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVTNNazBpOFdzVmpNR0N6bHB2QmRnMktseUY0ZWlwTkpubWN3dFpuQUxJcXE0M0dEdmU1NVJRdlhrSEZFNVFQaGlNRUNRVlV2UWtHc3AzRko0MURSVDBjMDNab051dGY0V0dpYVVLWnZtNkVmcXc?oc=5",
-      "source": "Asian Hospital & Healthcare Management",
-      "publishedAt": "2026-11-25T19:18:23+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Asian Hospital & Healthcare Management on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "de65954a2dc2dbc9",
-      "title": "AI Healthcare Regulations in Vietnam: Compliance Guide",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NVTNNazBpOFdzVmpNR0N6bHB2QmRnMktseUY0ZWlwTkpubWN3dFpuQUxJcXE0M0dEdmU1NVJRdlhrSEZFNVFQaGlNRUNRVlV2UWtHc3AzRko0MURSVDBjMDNab051dGY0V0dpYVVLWnZtNkVmcXc?oc=5",
-      "source": "Asian Hospital & Healthcare Management",
-      "publishedAt": "2026-11-25T19:18:23+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from Asian Hospital & Healthcare Management on privacy & data in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
