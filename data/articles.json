@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-26T17:41:45.375406+00:00",
+  "updatedAt": "2026-12-27T18:05:39.095996+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "7049340ebd5dcb85",
+      "title": "‘A very bleak future’: Geoffrey Hinton flags AI cyberattack risks, calls for FDA-style regulation",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNalYzX1QtOE52ZlZ0UXdMM2F3UW9tRDh3T0pmaUFCeXZ3bUpEVW96Vkw2VWkwRzVrODJPVmY3UUZTa1o0VkNIeENVaVBhM3Fsa0ctZ2hEbnBNQkV6dVBmbXYtZnpzd3hWczNyUHJqbTJwNS0wMU5NTzF4R2cxZkNiLUphc0FqSndNeFd3UWVadkNpLWNjNDZyVTlfWVA2MUE4UUZtYXdFQlZ3VGlyNXFkZVJjZThpS1ZVZUNtVDI5Vkh0cU9MY1BoWWJ5RHgxemFKekk5d9IB2gFBVV95cUxPbW1WalpzZHI4dVJoOEhiWHNTb0lNNjBxZ1RJQ1lHM1BvQlRPNk9xbVBrQ09Md3hRZFI1ckgtbHZtTlFObWhoSUxTcUdqN3lySGVjX2FUVkpQQWUzbS1MNkVWc1pQSlVzaXZ6LS16T2wzY0g3TGFTem84M2dRbmF4WFFEeTlNQ3Z2NXhidjh0aWFnYlc0SzBhdWRGN0dKME5pNkRrel9vZzFQeDNxcEJoN0hWYVdoeFZjSmM4R1RGRUd6QVg1ZG9wM0NpTXF2YjRucWIzam04czdmQQ?oc=5",
+      "source": "Firstpost",
+      "publishedAt": "2026-12-27T14:48:03+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Firstpost on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "2cc90da989ed2dc6",
+      "title": "Artificial intelligence in Canadian hospitals: reducing emergency wait times and improving imaging while protecting patient privacy",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOa19nOWtLcU8yWThLNFhjZVBveERCV2tBUW9fLTFtRFJwZ2RRMm5yWTNWbEJvcUozVXFPSDZ5U1Zkekh4S1hiZ2RUa095X3hBbWtfWEs0eUZodlpqd2VLS3FSVnFjOGs3X3ZKOWdJaGJ3TkhsZ05hcjhUWURaUVZrT2FNNy1yMklZMGJIaFAzVHFZZmdMN2xSdUV4TjdPVmlzMmlfalVEdE9IQVR4Z1lqeDg2d1dYeHBvaW5IUjlNd2VZaUhmLVhWZDd3VGlrZzhZMmFkN2dWT1REVklySkI3bXRqV0JWVDNXN1lTRWZqZWc1VHZxZGFXOE9USQ?oc=5",
+      "source": "arabcanadanews.ca",
+      "publishedAt": "2026-12-27T12:05:45+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from arabcanadanews.ca on privacy & data in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "0de1f30a4bc2851c",
       "title": "DataMEDS AI's Corexa Health to Offer Cold Chain 3PL Services to Peptide Manufacturers Following New FDA Compounding Policy",
@@ -111,6 +129,15 @@
       "description": "Reporting from Legal 500 on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "fe64061fd71ab2e9",
+      "title": "FDA balances faster AI adoption with safety as healthcare technology advances",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnZ1bC1adVhtN0EyZjlwV1lpSWlzczRjX0x5QnlzbWdyMGRvNllDWXpsTjRSbUZGdFRsUTMtc3A1MV9yVmJkc3JNa0dVd1JGMzdmekRtbGN2RDdEdUNrN3k3Z1ZKaEZsUTJjOTZwa1RhaUpzdXBva290QXpGLXVmVV9vMldvcFFTc21iZWkyb2hZV3BldjBQUVh2eGVtam1XS0owTA?oc=5",
+      "source": "London School of Business and Research (LSBR)",
+      "publishedAt": "2026-12-17T02:07:20+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from London School of Business and Research (LSBR) on safety & standards in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "27628ff624c83b7c",
       "title": "CTA Publishes New Standard For Healthcare AI",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3JPdUNJZnFNLV90c3VIcV9OVlFIeXAyWUNIbHNZMzB6VnJqTmhRWDMyWVZ0NFQzZEE0ZTc1dDRvWkFNcVd6Z2pDNHdqVGJqREdVY01ZZEEtb1pnM2NBcGpJZ21ySlJMdWZGdkFMY1gxU2RFTjQ5VTNWTl9LYXltcmxzb1F3Snc4bWRGa1lScFZndFhpbnF6YUNpNXFhZC1FMVRGeF94MjB2bmZ1NnhCdFlSLTdHSTQtNXBpMFB0Q3VER2UzY3ZPaVotaXQ?oc=5",
@@ -120,13 +147,13 @@
       "description": "Reporting from Legal 500 on safety & standards in health AI. Follow the source link for the full story and context."
     },
     {
-      "id": "771da8a55968fce8",
+      "id": "517be7133aaaba72",
       "title": "US lawmakers propose an FDA-style agency to regulate the AI industry",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VQjdHdnNDUG52U0RaQ29SWVpxa0dvZTJwa3JQUWZCTDZUalpFQkJMSElVLUg1T3gxQ1R3Ul9XZ0JQLUpScDlMZ2RvczlWVk1uUWd5Umh3NXRiUlFQUGppbFhzdlcwMlFlU0gycUdEZ0RqV0dBYm1r?oc=5",
-      "source": "Crypto Briefing",
-      "publishedAt": "2026-12-16T13:07:16+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Crypto Briefing on safety & standards in health AI. Follow the source link for the full story and context."
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oQmxBNWlpTGhVUW12eWxSWmtidTZHUEU5bEZkSlpKWllmRzhKcGdaalEyZzdRYlhxV19BQk9ILUtOckpBbWxKZ1JrS1RQdVY0U1lCenJn?oc=5",
+      "source": "Cryptonews.net",
+      "publishedAt": "2026-12-16T13:33:30+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Cryptonews.net on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "667cbb60837433bd",
@@ -399,6 +426,15 @@
       "description": "Reporting from Inside Precision Medicine on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
+      "id": "43b68b6c43ad9cfd",
+      "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
+      "source": "STAT",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
       "id": "8fd49ba90274ad7c",
       "title": "Can AI build more shared power and trust in health for Black communities?",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0pMMnJVVUl2aDBxdU5nMU1TUzRydVBOVEFPYW9raWpraXBRaXV0Z1cwN1NNT2R1eXg3YXNoUkh6Qmo3T3MxMVNmb1hIZXo2TlJXOWFWX1Y0VmsyQWN5WTZmdFNJNUFLVURSNlVRLXMyX1NnSnQ1anRFLUVETk1IS0Q2X1QxLXVxSVJOOFNLLWVnak9kQlFHd2lfUy1FWjg1ejNrTWpMREdYdktB?oc=5",
@@ -496,15 +532,6 @@
       "publishedAt": "2026-11-29T08:00:00+00:00",
       "topic": "Health equity",
       "description": "Reporting from CityNews Toronto on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "4949222a73624007",
-      "title": "Information Entropy and AI Framework Tackles Essential Medicines Regulatory Uncertainty",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVhXdUZqMjNiNUZHS1JxazBJdkdvWHNCcUsxTjZuUWYzaGd2VGo5NVhOZ1psT3ZxWk9abGV6RUsyamx3Q1hvZmFlR1Jaak0zdno0bGNSbFBNRWdGeDAxLUM0ZU8wYWtrdVh3emNJSE9qOVVNV1ZIVGxrb2t1WVJpOEFla3lpVHJucWp1WXduUUU5N2R2WWR5WXctQVloQnhJeXBiQ1h3NWtKcmVSNVkzLVZR?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-27T10:01:47+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
