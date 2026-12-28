@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-27T18:05:39.095996+00:00",
+  "updatedAt": "2026-12-28T22:32:22.289476+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "210f56272e18ecf9",
+      "title": "“We're likely to get some big disaster”: ‘Godfather of AI’ Geoffrey Hinton warns about rapidly advancing AI, suggests FDA-style regulation",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeEFpbEgwS2l3b0FvdkQxQndHNFZFUTk5Mzdkay13U1J6SE5ranRTbTN6a01KVXNkR2tsRVgxb2x3Y0kwQk94QmRPZDF3UUp0bTJ5R1lodl92UFZrWlQySXlLZXFrbTlPa1BXUVdxVmRfdWpHQ1J1UkRSSFRLVjliaDVIeUR0UjZLNFVnWlhQMzRrLWZic0FzVXFDdUVnekJFaDNQVnR2cGNrNmFPUkoxQUg5WmtNWUcwQ2ZoVHhwN29DTFRY?oc=5",
+      "source": "primetimer.com",
+      "publishedAt": "2026-12-27T20:52:00+00:00",
+      "topic": "Safety & standards",
+      "description": "Reporting from primetimer.com on safety & standards in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "7049340ebd5dcb85",
       "title": "‘A very bleak future’: Geoffrey Hinton flags AI cyberattack risks, calls for FDA-style regulation",
@@ -426,15 +435,6 @@
       "description": "Reporting from Inside Precision Medicine on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
-      "id": "43b68b6c43ad9cfd",
-      "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
-      "source": "STAT",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
       "id": "8fd49ba90274ad7c",
       "title": "Can AI build more shared power and trust in health for Black communities?",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0pMMnJVVUl2aDBxdU5nMU1TUzRydVBOVEFPYW9raWpraXBRaXV0Z1cwN1NNT2R1eXg3YXNoUkh6Qmo3T3MxMVNmb1hIZXo2TlJXOWFWX1Y0VmsyQWN5WTZmdFNJNUFLVURSNlVRLXMyX1NnSnQ1anRFLUVETk1IS0Q2X1QxLXVxSVJOOFNLLWVnak9kQlFHd2lfUy1FWjg1ejNrTWpMREdYdktB?oc=5",
@@ -442,6 +442,15 @@
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "topic": "Health equity",
       "description": "Reporting from Brookings on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "43b68b6c43ad9cfd",
+      "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
+      "source": "STAT",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "0956a8a983c505e6",
