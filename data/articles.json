@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-29T20:00:16.088951+00:00",
+  "updatedAt": "2026-12-30T23:32:04.780109+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "62e473e676ce3b64",
+      "title": "Artificial Intelligence Can Influence Diagnoses and Treatment of Ukrainians — Ministry of Health Has Prepared a Draft Law",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb2xBNEI4dUl1bGtuRW44QS1uZ3NLOTd2NFl1VFJTTThDTjlHU3hGUVpkNmgtVTJYRXU4SFpSRml3bDVXRV9VOEFkZVFUcWZad0ZBclNRTkJlemlWdlpGSkJtRUNoUmlYZFlHNzA5UFpJNWZmSDRtYzdhVmdCRmRXX1Y2eHIwa2pyNE9uQWVjdlJLYjFHWUxqSmt4RjlhX1hSSnRMRXJHSjlLWWZvdTVtaHJ5ZHdUNFlVWk01Z0ZjVklMLVRVejA4Q3B3dlBNM2Vtckwyb0N1RGlNZw?oc=5",
+      "source": "Судово-юридична газета",
+      "publishedAt": "2026-12-30T12:00:00+00:00",
+      "topic": "Health equity",
+      "description": "Reporting from Судово-юридична газета on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "c83712c7428a62f3",
+      "title": "OpenAI Investor Vinod Khosla Sounds Alarm on AI in Healthcare, Wants FDA Safety Checks Before Wider Adoption",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ3dRUTVnTDNOR0NaalVGN19jbWh3eUFqdGRKdGE3QjQ4Ry1hNWYxTG0yX0ZqZ3FVaU0ySHhHeUg4MEVLc1lzdUJnd2p3Zi1oSEVtSTRWVWp0TmdwWHgxSHlPNnhJM1h6a21RejlVTkhJSTdJSUFXUklJSDdObUhUYnV1TFJib2NvRy1pZkFxb1Z4VUJ4c1QwREtsMFpFOHNYak9mblV4ZG5wY001dnRLX0RNYWFyazBKb3J5Zm9HWHFzRzJGaGtQMk5yU200bWV6X0Rlbk9lT3EyNGozclZNQUh3WksydmZzTVdROFlwT1Y4SEtyNVJQNl93?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-30T08:31:15+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from TradingView on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "135b5c0456622116",
+      "title": "OpenAI Investor Vinod Khosla Sounds Alarm on AI in Healthcare, Wants FDA Safety Checks Before Wider Adopt",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXVpSE4zb3RjYjM1TFBsbXFUeTd5eTBpZWg0amR0MGw4WG5QWGpsbWY1QVNGQjE2SzNZY3Qwa2hNSlo1VUhVOFFXOUMzVEx2YzBoNEROUHVuUFZfa0g3NHQyem5YRVJqWGlRVlZuQW9SMm9BRk1xUXc5UkR3ZFowY0xUUlQyUndTTjc1WHc5MkRmVTZlc1pCU2RZUk1YVV95eGpRQjZOeGxIaV82ZjNXUm4wS3pndGlJWHZaby1Paw?oc=5",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-30T08:31:15+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from Benzinga on policy & oversight in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "210f56272e18ecf9",
       "title": "“We're likely to get some big disaster”: ‘Godfather of AI’ Geoffrey Hinton warns about rapidly advancing AI, suggests FDA-style regulation",
@@ -435,15 +462,6 @@
       "description": "Reporting from Inside Precision Medicine on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
-      "id": "43b68b6c43ad9cfd",
-      "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
-      "source": "STAT",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
       "id": "8fd49ba90274ad7c",
       "title": "Can AI build more shared power and trust in health for Black communities?",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0pMMnJVVUl2aDBxdU5nMU1TUzRydVBOVEFPYW9raWpraXBRaXV0Z1cwN1NNT2R1eXg3YXNoUkh6Qmo3T3MxMVNmb1hIZXo2TlJXOWFWX1Y0VmsyQWN5WTZmdFNJNUFLVURSNlVRLXMyX1NnSnQ1anRFLUVETk1IS0Q2X1QxLXVxSVJOOFNLLWVnak9kQlFHd2lfUy1FWjg1ejNrTWpMREdYdktB?oc=5",
@@ -451,6 +469,15 @@
       "publishedAt": "2026-12-02T08:00:00+00:00",
       "topic": "Health equity",
       "description": "Reporting from Brookings on health equity in health AI. Follow the source link for the full story and context."
+    },
+    {
+      "id": "43b68b6c43ad9cfd",
+      "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
+      "source": "STAT",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "topic": "Policy & oversight",
+      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "0956a8a983c505e6",
@@ -496,42 +523,6 @@
       "publishedAt": "2026-12-01T00:25:10+00:00",
       "topic": "Policy & oversight",
       "description": "Reporting from KFF on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "bc1f40017b621366",
-      "title": "FDA clears AI software that turns retinal images into cardiovascular risk assessments",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTjJxYlhpc05zY3NnbjBJSDdOeEIxOWRMcnFUVW5wZVlSaDNobVB5aUg1TXhwY3h5djdqa1QxekFIVjBGZnBKRlRmYmEtSHp3VVc4WFFsR3ZkUjlkZi15SjF3LUVuM1Y3NzloUmNSbmRTcHgtMUV5Q25DdGEyVFVFUkoxQzBwU2d2a2pnWmo1N2wtMXZSREs2WXZ4anhkSmNYVDVUZUpXQ05YX2paUUlBc0pMOTRhRGhBWnVucjZqd1VFTW9RalZIYWxGdHZpZDVZNXg3YWtKV3U?oc=5",
-      "source": "Cardiovascular Business",
-      "publishedAt": "2026-11-30T20:32:06+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Cardiovascular Business on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "12b462c86a556eb9",
-      "title": "FDA Authorized Over 1,200 Medical AI Devices as Critical Safety Gaps Emerge",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWE5EY3ljWXJ4RXduekh5VE04eVFSNVRrSS1pSXdZMXdLSzNGMmNQeVRraDQ3T2FPLXIwcUxZdGU2TlFHV09vOGxxdHNyN3pSZENRVHFSTUlSaUJkUEZJaTNjeFJvX0lIUHRpc01EMHlualk4MFIyWUpaRVhVM1pLRVZQV3doWUV1S3JqNnhoLWdNOEp5U2k0eDFuQktwRkVS?oc=5",
-      "source": "Bioengineer.org",
-      "publishedAt": "2026-11-30T14:59:16+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Bioengineer.org on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "4aeba71f03394ecd",
-      "title": "Digital ailments: The risks that AI brings to the healthcare industry",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTBGSDZFQ2pXNTQxQTI0QUxvemtVN3M0U0dDOFdWM0tGRGJQS3l1WFhCZzJ1Wi05TExoZkE3UFlGVklJYm9KOTMzMWEtQi1NTHFrME9Fc1lXQ1JsLUlZSWpBZzkxM0FsNjFHLXUxbVBhOS1oUXlKTUhQYzVNZFZvY3pSOXdCcExQSjRvUzFYNWxwTzJWSmxZOTFLWWg3TUJGbHNn?oc=5",
-      "source": "SC Media",
-      "publishedAt": "2026-11-30T11:00:00+00:00",
-      "topic": "Privacy & data",
-      "description": "Reporting from SC Media on privacy & data in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "6378c7023132f297",
-      "title": "Healthcare AI Governance Market Size, Share & Growth [2034]",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTVZueG5IMVY4NWtOaVhjeENSaGZHbkRuS1pZdllVSlhXM2lfZFZSd3hvN3FVVVBfOUFhaXdsOGExNTFoSkE5VWw1ZU9BLU1NWjBzbWd2WlpGY255ZjNqTHEwdE9nVkk5a2FDMklZcGpybmVtbXRvbzU0RUJxNDYyR2ZndU4?oc=5",
-      "source": "Fortune Business Insights",
-      "publishedAt": "2026-11-30T08:00:00+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Fortune Business Insights on health equity in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
