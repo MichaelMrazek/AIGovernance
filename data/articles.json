@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-31T19:53:51.834925+00:00",
+  "updatedAt": "2027-01-01T19:55:09.717271+00:00",
   "demo": false,
   "articles": [
+    {
+      "id": "51fbaf7de31d3495",
+      "title": "AI in Healthcare: Why Internet Governance Matters as Much as Medical Innovation",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONi11d01CTF9pc1p1aWdKWS1WMS1OY0hSRE5IWFMyR2ZQLUM1cXpmRjlDSGlIRlNjay1HVmxaSHRHSFRoM25udHdHbHRSdVJ0ZW81S1RyUTBJMVNLRVRTeGdZOEZ1TjJLRG9MMFBBM1NTcXQwTjItUHE2WEpidVduYjdfMmVka3B3NXo4XzItNng5NXlmcF8yYlk1V2h3RXVpSWcxNmF3YmI?oc=5",
+      "source": "CircleID",
+      "publishedAt": "2026-12-31T15:40:26+00:00",
+      "topic": "Privacy & data",
+      "description": "Reporting from CircleID on privacy & data in health AI. Follow the source link for the full story and context."
+    },
     {
       "id": "62e473e676ce3b64",
       "title": "Artificial Intelligence Can Influence Diagnoses and Treatment of Ukrainians — Ministry of Health Has Prepared a Draft Law",
@@ -233,8 +242,8 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLTFEOU45aF9vOUtRQ0ZQUVFUUk1lY2U4ZGxJRzk5R2M3eW0tNFN6LUpteTJwdlRDVHk2VEZYX3Z2cTBTQUhfRTdwUmczRXlDT0dReFAyOGJXTXhFYWFad3BUdjIyWFRGNGRReU82dXJZVDNacWFTQ1JWZW53eDcwZW1CSm1mUG9wQ1gwdWdwUlN1THpUNzY1LVZGc0lXa0w4eTdYR29fbk1INDZzckNOOUVfcWxoMDQxSzJhRUs3TkxQaUhkT1NQM0plNGxhcUU3X2IzZGtRdGNOQ1JuTHZveXJYZlh1dw?oc=5",
       "source": "Cureus",
       "publishedAt": "2026-12-13T08:00:00+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Cureus on safety & standards in health AI. Follow the source link for the full story and context."
+      "topic": "Policy & oversight",
+      "description": "Reporting from Cureus on policy & oversight in health AI. Follow the source link for the full story and context."
     },
     {
       "id": "5b88e9e38cb20db0",
@@ -460,60 +469,6 @@
       "publishedAt": "2026-12-02T20:01:35+00:00",
       "topic": "Safety & standards",
       "description": "Reporting from Glance by Eyes On Eyecare on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "9cd6de67bfb03ba8",
-      "title": "First AI Tool Predicting Breast Cancer Risk from 3D Mammogram Gets FDA Nod",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOU9tdWdVRlJ1MWJzV1dFR0VFQmNSYUtUVnBvWE02SlZoaE11bEFwTnN6SGd0aFhZS29iSlMxeWNyY3E1dHFJdGZlNWpiakw5UzF0dGJZRUZPOHloaTRtdElXYUdIcy0xbVc4clVpdEN1a1BXdVVFdV9WLUhzTm95eDA5UERxMFhVY29zVTd6ajBNNTVuZjdQX3NPSkIzNFdJY014QkxwZlprS29mZ2lMbkdGQ1dwYW4xeXpUME9aanJ3ZmE3TW5jcXdjMA?oc=5",
-      "source": "Inside Precision Medicine",
-      "publishedAt": "2026-12-02T18:43:45+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from Inside Precision Medicine on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "43b68b6c43ad9cfd",
-      "title": "RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHY1Q1MtZzhzT2VFcEZUdWI5ZWxTSmdCelFCZlRaM0NpLUlqZTM0dnlBOGc1dkkzclJMc1JEQWZfSEZfOGRocU1Lbk52TjFvMXNLbnNYLTgxeEY0V1dhckVtTmZkOC15WmhGQ3VKU3FmYWJwSXltSkVTdGswaTFxNC1QdmE0ZTFXVUlVS3Y0MjN6VVdQNTRDMFdkRnQ5LTZNTG8tZg?oc=5",
-      "source": "STAT",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "8fd49ba90274ad7c",
-      "title": "Can AI build more shared power and trust in health for Black communities?",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0pMMnJVVUl2aDBxdU5nMU1TUzRydVBOVEFPYW9raWpraXBRaXV0Z1cwN1NNT2R1eXg3YXNoUkh6Qmo3T3MxMVNmb1hIZXo2TlJXOWFWX1Y0VmsyQWN5WTZmdFNJNUFLVURSNlVRLXMyX1NnSnQ1anRFLUVETk1IS0Q2X1QxLXVxSVJOOFNLLWVnak9kQlFHd2lfUy1FWjg1ejNrTWpMREdYdktB?oc=5",
-      "source": "Brookings",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "topic": "Health equity",
-      "description": "Reporting from Brookings on health equity in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "0956a8a983c505e6",
-      "title": "From patient voice to patient influence: the MHRA’s next test in regulating AI (InHealth Associates, 2 December 2026)",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPMTJaUG5oYU1hc1Q0STJlc2lwclhtdDN1U0xjVnQ2RGhPdHN5VE9HanBjVzRuZGthM3RIYjViODZPYW16RllNSER1WXNuOElPTVFTbGFVQ3YtOUFWbTJaTFFNXy1Nc2tIcW9NY3B0ekJxNEd1Q2RoWVo1dHlIQ0FSenJBbElVOFFnYjQ3NlJfOG5GNXZZODFDZ3V0SGVTZlRKTTVPdmJrUzNXZWFnM0w3UVFlM1pJY0hvZXpMMDZWaFVDakZ5Umwyek1LWWxZd19tZkFhellHWFBmczBwdUhYVlRHQmxERmNBU0FTUFFQQVFSeVF2Z2M3TEVQUmRvVHVlbVZwV2lFUEZDZWhUY0YzeHQ1U3VnQlZINkJfSXlWV1RUamFSTXBUU2g3X2M5U3FuRm1mZGowMEtzTlNBUUd4WA?oc=5",
-      "source": "Patient Safety Learning - the hub",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Patient Safety Learning - the hub on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "0b3f5dbe8347cf49",
-      "title": "What Does the FDA Validation Program Mean for BlinkLab (ASX:BB1) and AI-Powered Autism Diagnostics?",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZTlyZ3UzemhsWGZ5Y2pDOER4Nm1uRU11eHhSZkFtSktsS3hxMFp4N2N1WGVucGE1RXpqNFNVZ2xRNjJ1R0FOckVNcFktQ3NKZ3oxYTlDeHFscmNpeUh2VW9kZG1yR3ZVUVBWcERBZHlpSkF3MU9mb2ROa1JHMXhZZ0xleTlTTGpkQXdCV3N2VTBwdVdJZ3R0V053NmVTcXZjUEg4STQ1SmpsWVg2eHh2QmhBeDdMRFRaLVlueVlwc29PcTEzb1dxNndmU1R6Z29Tc09xNy1IOHNybGdUQlljVA?oc=5",
-      "source": "Kalkine",
-      "publishedAt": "2026-12-02T08:00:00+00:00",
-      "topic": "Safety & standards",
-      "description": "Reporting from Kalkine on safety & standards in health AI. Follow the source link for the full story and context."
-    },
-    {
-      "id": "13ab74a50931f68d",
-      "title": "The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUVh4VEhBZHBzMTh1bWJNd3NSVEZCYUFZQkx5Um16c2E4M0I1YlI0OHBWWjdfWTZHT2tYSmU3VjFHdGFyOHhyX05wNGdsclA5bmk5Z2FNa3MwT19rdFpEdU96RDktanBoMmpVallhRFE1UlhHWkZiOHlmcWtTM0lVNEFvT0o0ZE1KSUVnRjhPVWNfT21FcGwxSG1B?oc=5",
-      "source": "STAT",
-      "publishedAt": "2026-12-01T23:01:08+00:00",
-      "topic": "Policy & oversight",
-      "description": "Reporting from STAT on policy & oversight in health AI. Follow the source link for the full story and context."
     }
   ],
   "warning": null
